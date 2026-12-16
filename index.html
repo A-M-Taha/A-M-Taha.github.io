@@ -8,15 +8,24 @@
 <meta property="og:title" content="Ahmed Taha, PhD — Food Materials">
 <meta property="og:description" content="Senior Researcher, FTMC Vilnius. Non-thermal processing (PEF, ultrasound) and the structure and function of food proteins.">
 <meta property="og:type" content="profile">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<meta property="og:url" content="https://a-m-taha.github.io/">
+<meta property="og:image" content="https://a-m-taha.github.io/photo.jpg">
+<meta property="og:image:alt" content="Portrait of Ahmed Taha">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://a-m-taha.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230f5e66'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='600' fill='%23fff' text-anchor='middle'%3EAT%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="photo.jpg">
+<link rel="preload" href="fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ahmed Taha",
   "honorificSuffix": "PhD",
+  "url": "https://a-m-taha.github.io/",
+  "image": "https://a-m-taha.github.io/photo.jpg",
+  "knowsLanguage": ["ar", "en"],
   "jobTitle": "Senior Researcher",
   "worksFor": {"@type": "Organization", "name": "Center for Physical Sciences and Technology (FTMC)"},
   "email": "mailto:ahmed.taha@ftmc.lt",
@@ -121,6 +130,23 @@ h3.sub{font-size:20px;margin:34px 0 10px}
 .plain li{padding:4px 0}
 .muted{color:var(--muted)}
 
+/* focus, selected papers, projects */
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.selected{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:0 0 30px;padding:0;list-style:none}
+.selected li{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.selected .meta{font-size:13px;color:var(--muted)}
+.selected .ptitle{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:16px;line-height:1.3;color:var(--ink)}
+.selected .why{margin:0;font-size:14.5px;color:var(--muted);flex:1}
+.selected .doi{margin-left:0}
+.status{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.status.writing{background:var(--gold-soft);color:var(--gold)}
+#projects .card{display:flex;flex-direction:column}
+#projects .card .status{margin-top:auto;align-self:flex-start}
+#projects .card p:last-of-type{margin-bottom:12px}
+.card .how{margin-top:8px;font-size:13.5px}
+.callout{margin-top:22px;padding:16px 18px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--accent-soft)}
+.callout p{margin:0}
+.callout p+p{margin-top:6px}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
@@ -147,6 +173,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="links">
       <a href="#about">About</a>
       <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
       <a href="#teaching">Teaching</a>
@@ -171,6 +198,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <p class="org">Bioelectrics Laboratory, Department of Functional Materials and Electronics<br>Center for Physical Sciences and Technology (FTMC), Vilnius, Lithuania</p>
         <div class="chips">
           <a class="chip primary" href="mailto:ahmed.taha@ftmc.lt">✉ ahmed.taha@ftmc.lt</a>
+          <a class="chip primary" href="Ahmed_Taha_CV.pdf" target="_blank" rel="noopener">↓ Download CV (PDF)</a>
           <a class="chip" href="https://scholar.google.com/citations?user=A6MyxrwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
           <a class="chip" href="https://orcid.org/0000-0002-2239-291X" target="_blank" rel="noopener">ORCID</a>
           <a class="chip" href="https://www.researchgate.net/profile/Ahmed-Taha-7" target="_blank" rel="noopener">ResearchGate</a>
@@ -207,8 +235,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="card"><h3>Protein–bioactive interactions</h3><p>Binding of polyphenols such as EGCG and flavonoids to food proteins, measured by spectroscopy and modelled by docking and MD.</p></div>
       <div class="card"><h3>Emulsions, gels and oleogels</h3><p>Protein-stabilized colloids for structure, stability and delivery of bioactives such as β-carotene.</p></div>
       <div class="card"><h3>Biodegradable films and coatings</h3><p>Casein and protein-based films with tunable mechanics, and edible coatings that extend shelf-life.</p></div>
-      <div class="card"><h3>Sustainable proteins</h3><p>Plant protein extraction and structuring, and side-stream valorization into clean-label ingredients.</p></div>
+      <div class="card"><h3>Sustainable proteins</h3><p>Plant protein extraction and structuring, and side-stream valorization into clean-label ingredients, including cocoa processing by-products with industry.</p></div>
       <div class="card"><h3>Bio-based phase change materials</h3><p>Nano-emulsions of bio-derived phase change materials for controlled heat storage.</p></div>
+      <div class="card"><h3>AI-assisted literature mining</h3><p>Agentic LLM workflows that extract processing conditions and their effects on proteins and enzymes from published studies.</p></div>
     </div>
 
     <h3 class="sub">Methods</h3>
@@ -216,14 +245,35 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <ul class="plain">
         <li><b>Spectroscopy:</b> circular dichroism, UV-vis, fluorescence quenching and binding, FTIR</li>
         <li><b>Thermal and structural:</b> DSC, XRD, polarized light microscopy</li>
-        <li><b>Colloidal:</b> DLS, ζ-potential, interfacial properties, emulsion stability</li>
+        <li><b>Colloidal and interfacial:</b> DLS, ζ-potential, interfacial tension, emulsion stability</li>
+        <li><b>Ingredient and material fabrication:</b> Maillard glycation, emulsions, emulsion gels and oleogels, encapsulation, amorphous solid dispersions, film casting, edible coatings</li>
       </ul>
       <ul class="plain">
-        <li><b>Mechanical:</b> rheology, texture analysis, film mechanics, in-vitro digestion</li>
+        <li><b>Mechanical:</b> rheology, texture analysis, gel and film mechanics, barrier properties, in-vitro digestion</li>
         <li><b>Microscopy:</b> optical, fluorescence and confocal</li>
-        <li><b>Processing:</b> nanosecond PEF (solid-state Marx generators), high-intensity ultrasound, cryogenic processing, film casting</li>
-        <li><b>Computational:</b> molecular dynamics (GROMACS), molecular docking (AutoDock Vina)</li>
+        <li><b>Processing:</b> PEF and nanosecond PEF (solid-state Marx generators), high-intensity ultrasound, cryogenic processing, high-pressure and rotor-stator homogenization</li>
+        <li><b>Computational:</b> molecular dynamics (GROMACS, CHARMM36, applied electric fields), docking (AutoDock Vina), fpocket, VMD, ChimeraX</li>
+        <li><b>Data and AI:</b> Python, R, statistical analysis, LLM-based workflows for literature data extraction</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Current projects</h2>
+    <p class="lead" style="margin:-6px 0 22px">Work under way in the Bioelectrics Laboratory at FTMC.</p>
+    <div class="cards">
+      <div class="card"><h3>nsPEF and <span style="white-space:nowrap">β-lactoglobulin</span></h3><p>How nanosecond pulsed electric fields change β-lactoglobulin structure, function and polyphenol binding.</p><p class="how muted">Experiments and molecular dynamics</p><span class="status">In progress</span></div>
+      <div class="card"><h3>Serum albumin under a single 90 ns pulse</h3><p>Structural change in BSA at 8–20 kV/cm and its effect on EGCG binding.</p><p class="how muted">GROMACS MD and AutoDock Vina, compared with DLS, ζ-potential, CD and fluorescence</p><span class="status writing">Manuscript in preparation</span></div>
+      <div class="card"><h3>Decanoic acid in casein micelles</h3><p>Where and how a fatty acid integrates into casein structures.</p><p class="how muted">DSC and XRD with pocket analysis and docking on AlphaFold casein models</p><span class="status writing">Manuscript in preparation</span></div>
+      <div class="card"><h3>Agentic AI for PEF literature data</h3><p>A multi-agent LLM workflow that extracts PEF effects on enzymes and proteins from published studies.</p><span class="status writing">Article in preparation</span></div>
+      <div class="card"><h3>Bio-based phase change material nano-emulsions</h3><p>Emulsifier design, colloidal stability and supercooling suppression for heat storage.</p><span class="status">In progress</span></div>
+      <div class="card"><h3>Cocoa by-product valorization</h3><p>Turning cocoa processing side-streams into food ingredients, with a Lithuanian cocoa company.</p><span class="status">In progress</span></div>
+    </div>
+    <div class="callout">
+      <p><b>Seeking partners: PULSIFood</b> (FutureFoodS Partnership, Call 3, innovative processing)</p>
+      <p>I am coordinating a consortium on PEF-assisted assembly of proteins recovered from food side-streams with polyphenols and fatty acids into clean-label emulsifiers and edible films. Groups and companies interested in joining are welcome to <a href="mailto:ahmed.taha@ftmc.lt?subject=PULSIFood%20partnership">get in touch</a>.</p>
     </div>
   </div>
 </section>
@@ -236,13 +286,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <h3>Senior Researcher</h3>
         <p class="where">Bioelectrics Laboratory, Dept. of Functional Materials and Electronics, FTMC, Vilnius, Lithuania</p>
         <ul>
-          <li>Nanosecond PEF effects on protein structure and polyphenol binding, combining experiments with molecular dynamics</li>
-          <li>Bio-derived phase change material nano-emulsions for heat storage</li>
+          <li>Lead research on nanosecond PEF effects on whey and serum proteins and their polyphenol binding, combining experiments with molecular dynamics and docking</li>
+          <li>Bio-derived phase change material nano-emulsions for heat storage: emulsifier design, colloidal stability, supercooling suppression</li>
+          <li>Valorization of cocoa processing by-products with a Lithuanian cocoa company</li>
+          <li>National and European grant proposals</li>
         </ul>
       </div></li>
       <li><div class="when">Apr 2025 – Jun 2026</div><div>
         <h3>Postdoctoral Scholar</h3>
-        <p class="where">Department of Food Science, The Pennsylvania State University, USA</p>
+        <p class="where">Department of Food Science, The Pennsylvania State University, USA · with Prof. Federico M. Harte</p>
         <ul>
           <li>USDA-funded Oleoproteins project: protein–lipid assemblies, amorphous solid dispersions and casein-based biodegradable films</li>
           <li>Co-developed proposals to Dairy Management Inc. and the Pennsylvania Department of Agriculture</li>
@@ -290,11 +342,22 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <h2>Publications</h2>
     <p class="muted" style="margin-top:-8px">Full and current list on <a href="https://scholar.google.com/citations?user=A6MyxrwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>. <span class="badge" style="margin-left:0">Highly Cited</span> = Web of Science Highly Cited Paper.</p>
 
+    <h3 class="sub" style="margin-top:8px">Selected papers</h3>
+    <ul class="selected">
+      <li><span class="meta">Food Hydrocolloids · 2025 · first author</span><span class="ptitle">BSA/EGCG binding affinity modified by nanosecond pulsed electric field</span><p class="why">How a nanosecond electric pulse changes the way serum albumin binds EGCG, the main green-tea polyphenol.</p><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.111184" target="_blank" rel="noopener">Read the paper ↗</a></li>
+      <li><span class="meta">Food Hydrocolloids · 2026 · first author</span><span class="ptitle">Tailoring the structure and mechanical properties of casein biodegradable films with decanoic acid</span><p class="why">Using decanoic acid, a natural fatty acid, to tune the structure and strength of biodegradable milk-protein films.</p><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.112326" target="_blank" rel="noopener">Read the paper ↗</a></li>
+      <li><span class="meta">Foods · 2022 · review <span class="badge" style="margin-left:0">Highly Cited</span></span><span class="ptitle">Pulsed electric field: Fundamentals and effects on the structural and techno-functional properties of dairy and plant proteins</span><p class="why">A review of how pulsed electric fields change the structure and functional properties of dairy and plant proteins.</p><a class="doi" href="https://doi.org/10.3390/foods11111556" target="_blank" rel="noopener">Read the paper ↗</a></li>
+      <li><span class="meta">Trends in Food Science &amp; Technology · 2020 · review <span class="badge" style="margin-left:0">Highly Cited</span></span><span class="ptitle">Ultrasonic emulsification: An overview on the preparation of different emulsifiers-stabilized emulsions</span><p class="why">A review of how ultrasound is used to make stable food emulsions with different emulsifiers.</p><a class="doi" href="https://doi.org/10.1016/j.tifs.2020.09.024" target="_blank" rel="noopener">Read the paper ↗</a></li>
+    </ul>
+    <h3 class="sub">All journal articles</h3>
     <div class="pubtools" role="group" aria-label="Filter publications">
       <button class="filter" data-f="all" aria-pressed="true">All</button>
       <button class="filter" data-f="pef" aria-pressed="false">Pulsed electric field</button>
       <button class="filter" data-f="us" aria-pressed="false">Ultrasound</button>
       <button class="filter" data-f="col" aria-pressed="false">Emulsions &amp; gels</button>
+      <button class="filter" data-f="film" aria-pressed="false">Films &amp; coatings</button>
+      <button class="filter" data-f="bind" aria-pressed="false">Protein–polyphenol binding</button>
+      <button class="filter" data-f="cryo" aria-pressed="false">Cryogenic processing</button>
       <button class="filter" data-f="rev" aria-pressed="false">Reviews</button>
       <input id="q" type="search" placeholder="Search titles, journals…" aria-label="Search publications">
     </div>
@@ -302,8 +365,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <ul class="pubs" id="publist">
       <li data-t="pef"><span class="yr">2026</span>da Silva, R.R., Celiesiute-Germaniene, R., Straksys, A., <span class="me">Taha, A.</span>, Doyen, A., de Carvalho, A.F., Casanova, F., Stirke, A. <span class="title">Structural and techno-functional modifications of pea protein fractions by non-thermal technologies.</span> <i>Food Research International</i>, 118944.</li>
       <li data-t="film"><span class="yr">2026</span><span class="me">Taha, A.</span>, Sharma, D., Harte, F.M. <span class="title">Tailoring the structure and mechanical properties of casein biodegradable films with decanoic acid.</span> <i>Food Hydrocolloids</i>, 174, 112326. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.112326" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t=""><span class="yr">2026</span>Mourad, F.K., <span class="me">Taha, A.</span>, Sun, H., Zeng, Q., Cai, Z. <span class="title">Preservation of supramolecular structure and technofunctionality in egg yolk granules via cryogenic processing.</span> <i>International Journal of Biological Macromolecules</i>, 337(1), 149597. <a class="doi" href="https://doi.org/10.1016/j.ijbiomac.2025.149597" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="pef"><span class="yr">2025</span><span class="me">Taha, A.</span>, Casanova, F., Khalifa, I., Talaikis, M., Kirsnytė, M., Stirkė, A. <span class="title">BSA/EGCG binding affinity modified by nanosecond pulsed electric field.</span> <i>Food Hydrocolloids</i>, 111184. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.111184" target="_blank" rel="noopener">DOI ↗</a></li>
+      <li data-t="cryo"><span class="yr">2026</span>Mourad, F.K., <span class="me">Taha, A.</span>, Sun, H., Zeng, Q., Cai, Z. <span class="title">Preservation of supramolecular structure and technofunctionality in egg yolk granules via cryogenic processing.</span> <i>International Journal of Biological Macromolecules</i>, 337(1), 149597. <a class="doi" href="https://doi.org/10.1016/j.ijbiomac.2025.149597" target="_blank" rel="noopener">DOI ↗</a></li>
+      <li data-t="pef bind"><span class="yr">2025</span><span class="me">Taha, A.</span>, Casanova, F., Khalifa, I., Talaikis, M., Kirsnytė, M., Stirkė, A. <span class="title">BSA/EGCG binding affinity modified by nanosecond pulsed electric field.</span> <i>Food Hydrocolloids</i>, 111184. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.111184" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="us col"><span class="yr">2025</span>Fatma, D., <span class="me">Taha, A.</span>, Queiroz, L.S., et al. <span class="title">Effects of ultrasound treatment on emulsifying properties of pea protein isolates obtained from four different pea flour varieties.</span> <i>Foods</i>, 14(9), 1634. <a class="doi" href="https://doi.org/10.3390/foods14091634" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="us"><span class="yr">2025</span>Mohammed, M., Khoder, R.M., <span class="me">Taha, A.</span>, et al. <span class="title">Effect of ultrasonic degradation on the physicochemical property, structure characterization, and bioactivity of <i>Houttuynia cordata</i> polysaccharide.</span> <i>Ultrasonics Sonochemistry</i>, 116, 107331. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2025.107331" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="pef"><span class="yr">2024</span>Stankevič, V., Jonynaitė, K., <span class="me">Taha, A.</span>, et al. <span class="title">The advancement and utilization of Marx electric field generator for protein extraction and inducing structural alterations.</span> <i>Applied Sciences</i>, 14(9), 3886. <a class="doi" href="https://doi.org/10.3390/app14093886" target="_blank" rel="noopener">DOI ↗</a></li>
@@ -318,7 +381,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <li data-t="col"><span class="yr">2021</span>Tian, Y., <span class="me">Taha, A.</span>, Zhang, P., et al. <span class="title">Effects of protein concentration, pH, and NaCl concentration on the physicochemical, interfacial, and emulsifying properties of β-conglycinin.</span> <i>Food Hydrocolloids</i>, 118, 106784. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2021.106784" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="us col"><span class="yr">2021</span>Li, L., <span class="me">Taha, A.</span>, Geng, M., et al. <span class="title">Ultrasound-assisted gelation of β-carotene enriched oleogels based on candelilla wax-nut oils: Physical properties and in-vitro digestion analysis.</span> <i>Ultrasonics Sonochemistry</i>, 79, 105762. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2021.105762" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="us col"><span class="yr">2021</span>Geng, M., Hu, T., Zhou, Q., <span class="me">Taha, A.</span>, et al. <span class="title">Effects of different nut oils on the structures and properties of gel-like emulsions induced by ultrasound using soy protein as an emulsifier.</span> <i>International Journal of Food Science &amp; Technology</i>, 56(4), 1649–1660. <a class="doi" href="https://doi.org/10.1111/ijfs.14786" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t=""><span class="yr">2021</span>Tian, Y., Xu, G., Cao, W., Li, J., <span class="me">Taha, A.</span>, et al. <span class="title">Interaction between pH-shifted β-conglycinin and flavonoids hesperetin/hesperidin: Characterization of nanocomplexes and binding mechanism.</span> <i>LWT</i>, 140, 110698. <a class="doi" href="https://doi.org/10.1016/j.lwt.2020.110698" target="_blank" rel="noopener">DOI ↗</a></li>
+      <li data-t="bind"><span class="yr">2021</span>Tian, Y., Xu, G., Cao, W., Li, J., <span class="me">Taha, A.</span>, et al. <span class="title">Interaction between pH-shifted β-conglycinin and flavonoids hesperetin/hesperidin: Characterization of nanocomplexes and binding mechanism.</span> <i>LWT</i>, 140, 110698. <a class="doi" href="https://doi.org/10.1016/j.lwt.2020.110698" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="us col rev"><span class="yr">2020</span><span class="me">Taha, A.</span>, Ahmed, E., Ismaiel, A., et al. <span class="title">Ultrasonic emulsification: An overview on the preparation of different emulsifiers-stabilized emulsions.</span> <i>Trends in Food Science &amp; Technology</i>, 105, 363–377. <span class="badge">Highly Cited</span> <a class="doi" href="https://doi.org/10.1016/j.tifs.2020.09.024" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="col"><span class="yr">2020</span>Tian, Y., Zhang, Z., Zhang, P., <span class="me">Taha, A.</span>, et al. <span class="title">The role of conformational state of pH-shifted β-conglycinin on the oil/water interfacial properties and emulsifying capacities.</span> <i>Food Hydrocolloids</i>, 108, 105990. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2020.105990" target="_blank" rel="noopener">DOI ↗</a></li>
       <li data-t="us col"><span class="yr">2019</span><span class="me">Taha, A.</span>, Ahmed, E., Hu, T., et al. <span class="title">Effects of different ionic strengths on the physicochemical properties of plant and animal proteins-stabilized emulsions fabricated using ultrasound emulsification.</span> <i>Ultrasonics Sonochemistry</i>, 58, 104627. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2019.104627" target="_blank" rel="noopener">DOI ↗</a></li>
@@ -328,6 +391,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <li data-t="us col"><span class="yr">2018</span><span class="me">Taha, A.</span>, Hu, T., Zhang, Z., et al. <span class="title">Effect of different oils and ultrasound emulsification conditions on the physicochemical properties of emulsions stabilized by soy protein isolate.</span> <i>Ultrasonics Sonochemistry</i>, 49, 283–293. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2018.08.020" target="_blank" rel="noopener">DOI ↗</a></li>
     </ul>
     <p class="empty" id="empty" hidden>No publications match that search.</p>
+
+    <h3 class="sub">Under review</h3>
+    <ul class="pubs">
+      <li><span class="yr">2026</span><span class="me">Taha, A.</span>, Shunekeyeva, A., Harte, F.M. <span class="title">From opacity to clarity: Modulating the microstructure of decanoic acid–casein gels through controlled interactions.</span> Submitted to <i>Food Hydrocolloids</i>.</li>
+      <li><span class="yr">2026</span><span class="me">Taha, A.</span>, Shunekeyeva, A., Harte, F.M. <span class="title">Effects of protein-to-decanoic acid molar ratios on the structural transitions, mechanical and barrier properties of casein films.</span> Submitted to <i>LWT</i>.</li>
+    </ul>
 
     <h3 class="sub">Book chapters</h3>
     <ul class="pubs">
@@ -403,14 +472,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <a class="chip primary" href="mailto:ahmed.taha@ftmc.lt">✉ ahmed.taha@ftmc.lt</a>
       <a class="chip" href="https://www.ftmc.lt" target="_blank" rel="noopener">FTMC</a>
     </div>
-    <p class="muted" style="margin-top:16px">Center for Physical Sciences and Technology (FTMC), Vilnius, Lithuania ·</p>
+    <p class="muted" style="margin-top:16px">Center for Physical Sciences and Technology (FTMC), Vilnius, Lithuania · Languages: Arabic (native), English (fluent)</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Ahmed Taha</span>
-    <span>Last updated November 2026</span>
+    <span>Last updated December 2026</span>
   </div>
 </footer>
 
