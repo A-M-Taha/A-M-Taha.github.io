@@ -42,16 +42,19 @@
   --bg:#fbfaf7; --surface:#ffffff; --ink:#1c2226; --muted:#5b666d; --line:#e4e1da;
   --accent:#0f5e66; --accent-soft:#e3efef; --gold:#9a6b12; --gold-soft:#f6ecd7;
   --radius:12px; --max:1040px;
+  --cta-bg:#0f5e66; --cta-ink:#fbfaf7; --cta-chip-bg:#fbfaf7; --cta-chip-ink:#0f5e66;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --bg:#111517; --surface:#171d20; --ink:#e7ecee; --muted:#9aa7ad; --line:#263035;
     --accent:#5fc2c9; --accent-soft:#16343a; --gold:#e0b45c; --gold-soft:#3a2e15;
+    --cta-bg:#173c42; --cta-ink:#e7ecee; --cta-chip-bg:#5fc2c9; --cta-chip-ink:#111517;
   }
 }
 :root[data-theme="dark"]{
   --bg:#111517; --surface:#171d20; --ink:#e7ecee; --muted:#9aa7ad; --line:#263035;
   --accent:#5fc2c9; --accent-soft:#16343a; --gold:#e0b45c; --gold-soft:#3a2e15;
+    --cta-bg:#173c42; --cta-ink:#e7ecee; --cta-chip-bg:#5fc2c9; --cta-chip-ink:#111517;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -163,9 +166,91 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   #q{max-width:none;margin-left:0}
   nav .brand{display:none}
 }
+
+/* ---------- visual refresh ---------- */
+header.hero{position:relative;overflow:hidden;padding:72px 0 48px;
+  background:radial-gradient(900px 420px at 88% -12%,var(--accent-soft),transparent 70%),
+             radial-gradient(700px 320px at -5% 115%,var(--gold-soft),transparent 70%)}
+header.hero .wrap{position:relative;z-index:1}
+.hero .wave{position:absolute;z-index:0;right:-40px;top:26px;width:min(44vw,540px);height:96px;opacity:.28;pointer-events:none}
+.hero .wave path{fill:none;stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.avatar{box-shadow:0 0 0 1px var(--line),0 0 0 8px var(--accent-soft),0 18px 40px -18px rgba(15,94,102,.45)}
+.hero .tagline{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(18px,2.1vw,21px);line-height:1.45;color:var(--ink);max-width:620px;margin:14px 0 12px}
+.hero .role{color:var(--accent);font-weight:600;letter-spacing:.01em}
+.stats{box-shadow:0 12px 30px -22px rgba(0,0,0,.35)}
+.stat b{font-size:32px}
+/* section headings */
+section h2::before{content:"";display:block;width:40px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--gold));margin-bottom:14px}
+section.alt{background:color-mix(in srgb,var(--accent-soft) 38%,var(--bg))}
+section{padding:64px 0}
+/* cards */
+.card,.selected li{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover,.selected li:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(0,0,0,.4);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.ico{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--accent-soft);color:var(--accent);margin-bottom:12px}
+.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* timeline with rail */
+.timeline>li{position:relative;border-bottom:0;padding:14px 0}
+.timeline>li::before{content:"";position:absolute;left:169px;top:0;bottom:0;width:2px;background:var(--line)}
+.timeline>li:first-child::before{top:22px}
+.timeline>li:last-child::before{bottom:calc(100% - 22px)}
+.timeline>li::after{content:"";position:absolute;left:164px;top:20px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.timeline>li:first-child::after{background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
+.timeline>li>div:last-child{padding-left:16px}
+section.alt .timeline>li::after{background:color-mix(in srgb,var(--accent-soft) 38%,var(--bg))}
+section.alt .timeline>li:first-child::after{background:var(--accent)}
+/* nav */
+nav .links a{position:relative;padding:4px 0}
+nav .links a[aria-current="true"]{color:var(--ink)}
+nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--accent)}
+/* contact panel */
+.cta{position:relative;overflow:hidden;background:var(--cta-bg);color:var(--cta-ink);border-radius:20px;padding:40px 40px 64px;border:1px solid color-mix(in srgb,var(--cta-ink) 12%,transparent)}
+.cta h2{color:var(--cta-ink)}
+.cta h2::before{background:var(--cta-ink);opacity:.7}
+.cta .lead{color:var(--cta-ink);opacity:.92}
+.cta .chip{background:transparent;color:var(--cta-ink);border-color:color-mix(in srgb,var(--cta-ink) 45%,transparent)}
+.cta .chip.primary{background:var(--cta-chip-bg);color:var(--cta-chip-ink);border-color:var(--cta-chip-bg)}
+.cta .muted{color:var(--cta-ink);opacity:.78}
+.cta .wave{position:absolute;right:-30px;bottom:-6px;width:min(60%,560px);height:56px;opacity:.2;pointer-events:none}
+.cta .wave path{fill:none;stroke:var(--cta-ink);stroke-width:2;vector-effect:non-scaling-stroke}
+.cta>*{position:relative}
+.cta>.wave{position:absolute}
+.cta a:not(.chip){color:var(--cta-ink);text-decoration:underline}
+/* figures */
+.gallery{margin:34px 0 0}
+.gallery .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:780px}
+.gallery a{display:block;border-radius:var(--radius);overflow:hidden;background:#111;border:1px solid var(--line)}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:367/436;object-fit:cover;transition:transform .35s ease}
+.gallery a:hover img{transform:scale(1.04)}
+.gallery figcaption{max-width:780px;margin-top:10px;font-size:14px;color:var(--muted)}
+.gallery figcaption b{color:var(--ink);font-weight:600}
+.thumb{display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;margin:-4px 0 14px}
+.thumb img{display:block;width:100%;max-width:234px;height:auto}
+#projects .card.feature .body{display:flex;flex-direction:column;flex:1}
+@media (min-width:900px){
+  #projects .card.feature{grid-column:span 2;flex-direction:row;gap:20px}
+  #projects .card.feature .thumb{margin:0;flex:0 0 44%}
+}
+@media (max-width:560px){.gallery .shots{gap:6px}.gallery a{border-radius:8px}}
+/* scroll reveal (only when JS runs and motion is welcome) */
+@media (prefers-reduced-motion:no-preference){
+  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .js .rv.in{opacity:1;transform:none}
+}
+@media print{.js .rv{opacity:1!important;transform:none!important}}
+@media (max-width:760px){
+  header.hero{padding:44px 0 36px}
+  .hero .wave{top:auto;bottom:150px;width:120vw;opacity:.18}
+  section{padding:48px 0}
+  .timeline>li{padding-left:22px}
+  .timeline>li::before{left:5px}
+  .timeline>li::after{left:0}
+  .timeline>li>div:last-child{padding-left:0}
+  .cta{padding:28px 22px;border-radius:16px}
+}
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add("js")</script>
 
 <nav>
   <div class="wrap">
@@ -185,6 +270,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </nav>
 
 <header class="hero" id="top">
+  <svg class="wave" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H40 V22 H58 V70 H100 V22 H118 V70 H160 V22 H178 V70 H220 V22 H238 V70 H280 Q290 40 300 70 T320 70 T340 70 T360 70 T380 70 T400 70 T420 70 T440 70 T460 70 T480 70 T500 70 T520 70 T540 70 T560 70 T580 70 T600 70 T620 70 T640 70 T660 70 T680 70 T700 70"/></svg>
   <div class="wrap">
     <div class="grid">
       <div class="avatar">
@@ -195,6 +281,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div>
         <h1>Ahmed Taha, PhD</h1>
         <p class="role">Senior Researcher · Food Materials</p>
+        <p class="tagline">I use electric pulses and ultrasound to reshape food proteins, and turn them into better emulsions, gels and biodegradable films.</p>
         <p class="org">Bioelectrics Laboratory, Department of Functional Materials and Electronics<br>Center for Physical Sciences and Technology (FTMC), Vilnius, Lithuania</p>
         <div class="chips">
           <a class="chip primary" href="mailto:ahmed.taha@ftmc.lt">✉ ahmed.taha@ftmc.lt</a>
@@ -227,18 +314,27 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="research">
+<section id="research" class="alt">
   <div class="wrap">
     <h2>Research</h2>
     <div class="cards">
-      <div class="card"><h3>Processing-induced change in proteins</h3><p>How pulsed electric fields and power ultrasound alter the structure of casein, serum albumin, β-lactoglobulin and plant proteins.</p></div>
-      <div class="card"><h3>Protein–bioactive interactions</h3><p>Binding of polyphenols such as EGCG and flavonoids to food proteins, measured by spectroscopy and modelled by docking and MD.</p></div>
-      <div class="card"><h3>Emulsions, gels and oleogels</h3><p>Protein-stabilized colloids for structure, stability and delivery of bioactives such as β-carotene.</p></div>
-      <div class="card"><h3>Biodegradable films and coatings</h3><p>Casein and protein-based films with tunable mechanics, and edible coatings that extend shelf-life.</p></div>
-      <div class="card"><h3>Sustainable proteins</h3><p>Plant protein extraction and structuring, and side-stream valorization into clean-label ingredients, including cocoa processing by-products with industry.</p></div>
-      <div class="card"><h3>Bio-based phase change materials</h3><p>Nano-emulsions of bio-derived phase change materials for controlled heat storage.</p></div>
-      <div class="card"><h3>AI-assisted literature mining</h3><p>Agentic LLM workflows that extract processing conditions and their effects on proteins and enzymes from published studies.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><h3>Processing-induced change in proteins</h3><p>How pulsed electric fields and power ultrasound alter the structure of casein, serum albumin, β-lactoglobulin and plant proteins.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="18" cy="7" r="3"/><circle cx="12" cy="18" r="3"/><path d="M9 7h6M7.6 9.6l3 5.8M16.4 9.6l-3 5.8"/></svg></span><h3>Protein–bioactive interactions</h3><p>Binding of polyphenols such as EGCG and flavonoids to food proteins, measured by spectroscopy and modelled by docking and MD.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s-6 6.5-6 11a6 6 0 0 0 12 0c0-4.5-6-11-6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><h3>Emulsions, gels and oleogels</h3><p>Protein-stabilized colloids for structure, stability and delivery of bioactives such as β-carotene.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span><h3>Biodegradable films and coatings</h3><p>Casein and protein-based films with tunable mechanics, and edible coatings that extend shelf-life.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20c0-9 7-16 16-16 0 9-7 16-16 16z"/><path d="M4 20 13 11"/></svg></span><h3>Sustainable proteins</h3><p>Plant protein extraction and structuring, and side-stream valorization into clean-label ingredients, including cocoa processing by-products with industry.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v8"/></svg></span><h3>Bio-based phase change materials</h3><p>Nano-emulsions of bio-derived phase change materials for controlled heat storage.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 3l1.8 4.7 4.7 1.8-4.7 1.8L11 16l-1.8-4.7L4.5 9.5l4.7-1.8z"/><path d="M18.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><h3>AI-assisted literature mining</h3><p>Agentic LLM workflows that extract processing conditions and their effects on proteins and enzymes from published studies.</p></div>
     </div>
+
+    <figure class="gallery">
+      <div class="shots">
+        <a href="images/casein-film-1.jpg" target="_blank" rel="noopener"><img src="images/casein-film-1.jpg" width="367" height="436" loading="lazy" alt="A clear, flexible casein-based film sheet on a black background"></a>
+        <a href="images/casein-film-2.jpg" target="_blank" rel="noopener"><img src="images/casein-film-2.jpg" width="366" height="436" loading="lazy" alt="A small transparent casein-based edible package holding coffee beans"></a>
+        <a href="images/casein-film-3.jpg" target="_blank" rel="noopener"><img src="images/casein-film-3.jpg" width="366" height="436" loading="lazy" alt="An empty sealed casein-based edible package"></a>
+      </div>
+      <figcaption><b>Early prototypes:</b> casein-based edible films and small packages made in the Bioelectrics Laboratory, FTMC. Barrier and mechanical properties are still being developed.</figcaption>
+    </figure>
 
     <h3 class="sub">Methods</h3>
     <div class="two">
@@ -265,7 +361,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <p class="lead" style="margin:-6px 0 22px">Work under way in the Bioelectrics Laboratory at FTMC.</p>
     <div class="cards">
       <div class="card"><h3>nsPEF and <span style="white-space:nowrap">β-lactoglobulin</span></h3><p>How nanosecond pulsed electric fields change β-lactoglobulin structure, function and polyphenol binding.</p><p class="how muted">Experiments and molecular dynamics</p><span class="status">In progress</span></div>
-      <div class="card"><h3>Serum albumin under a single 90 ns pulse</h3><p>Structural change in BSA at 8–20 kV/cm and its effect on EGCG binding.</p><p class="how muted">GROMACS MD and AutoDock Vina, compared with DLS, ζ-potential, CD and fluorescence</p><span class="status writing">Manuscript in preparation</span></div>
+      <div class="card feature"><div class="thumb"><img src="images/bsa-md-snapshot.png" width="234" height="165" loading="lazy" alt="Ribbon model of bovine serum albumin from a molecular dynamics simulation, with helices in purple"></div><div class="body"><h3>Serum albumin under a single 90 ns pulse</h3><p>Structural change in BSA at 8–20 kV/cm and its effect on EGCG binding.</p><p class="how muted">GROMACS MD and AutoDock Vina, compared with DLS, ζ-potential, CD and fluorescence</p><span class="status writing">Manuscript in preparation</span></div></div>
       <div class="card"><h3>Decanoic acid in casein micelles</h3><p>Where and how a fatty acid integrates into casein structures.</p><p class="how muted">DSC and XRD with pocket analysis and docking on AlphaFold casein models</p><span class="status writing">Manuscript in preparation</span></div>
       <div class="card"><h3>Agentic AI for PEF literature data</h3><p>A multi-agent LLM workflow that extracts PEF effects on enzymes and proteins from published studies.</p><span class="status writing">Article in preparation</span></div>
       <div class="card"><h3>Bio-based phase change material nano-emulsions</h3><p>Emulsifier design, colloidal stability and supercooling suppression for heat storage.</p><span class="status">In progress</span></div>
@@ -278,7 +374,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="experience">
+<section id="experience" class="alt">
   <div class="wrap">
     <h2>Experience</h2>
     <ul class="timeline">
@@ -414,7 +510,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="teaching">
+<section id="teaching" class="alt">
   <div class="wrap">
     <h2>Teaching and mentoring</h2>
     <div class="two">
@@ -464,8 +560,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="contact">
+<section id="contact" style="border-top:0">
   <div class="wrap">
+    <div class="cta">
+<svg class="wave" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H40 V22 H58 V70 H100 V22 H118 V70 H160 V22 H178 V70 H220 V22 H238 V70 H280 Q290 40 300 70 T320 70 T340 70 T360 70 T380 70 T400 70 T420 70 T440 70 T460 70 T480 70 T500 70 T520 70 T540 70 T560 70 T580 70 T600 70 T620 70 T640 70 T660 70 T680 70 T700 70"/></svg>
     <h2>Contact</h2>
     <p class="lead">I welcome enquiries about collaboration, student projects and joint funding proposals in food protein chemistry, non-thermal processing and sustainable materials.</p>
     <div class="chips">
@@ -473,6 +571,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <a class="chip" href="https://www.ftmc.lt" target="_blank" rel="noopener">FTMC</a>
     </div>
     <p class="muted" style="margin-top:16px">Center for Physical Sciences and Technology (FTMC), Vilnius, Lithuania · Languages: Arabic (native), English (fluent)</p>
+    </div>
   </div>
 </section>
 
@@ -524,6 +623,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     });
     empty.hidden=shown>0;
   }
+})();
+
+// Scroll reveal and active nav link
+(function(){
+  var els=document.querySelectorAll('.card,.selected li,.timeline>li,.stats,.callout');
+  if(!('IntersectionObserver' in window)){return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%4)*60)+'ms';io.observe(el);});
+  var links={};[].forEach.call(document.querySelectorAll('nav .links a'),function(a){links[a.getAttribute('href').slice(1)]=a;});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){
+    var a=links[e.target.id]; if(!a) return;
+    if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});a.setAttribute('aria-current','true');}
+  });},{rootMargin:'-45% 0px -50% 0px'});
+  [].forEach.call(document.querySelectorAll('section[id]'),function(sec){so.observe(sec);});
+  addEventListener('scroll',function(){
+    if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){
+      Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});
+      links.contact&&links.contact.setAttribute('aria-current','true');
+    }
+  },{passive:true});
 })();
 </script>
 </body>
