@@ -230,6 +230,24 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
   #projects .card.feature{grid-column:span 2;flex-direction:row;gap:20px}
   #projects .card.feature .thumb{margin:0;flex:0 0 44%}
 }
+/* featured video showcase */
+.showcase{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:20px;box-shadow:0 12px 30px -22px rgba(0,0,0,.35)}
+.showcase .player{position:relative;border-radius:10px;overflow:hidden;background:#0e1621;border:1px solid var(--line);aspect-ratio:16/9}
+.showcase video{display:block;width:100%;height:100%;object-fit:cover}
+.showcase .body{display:flex;flex-direction:column;gap:10px}
+.showcase .body h3{font-size:21px;line-height:1.25}
+.showcase .body p{margin:0;font-size:15px;color:var(--muted)}
+.showcase .body .status{align-self:flex-start}
+.showcase .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:2px}
+.showcase .metric{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px 10px}
+.showcase .metric b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:18px;font-weight:600;color:var(--accent);line-height:1.2;font-variant-numeric:tabular-nums}
+.showcase .metric small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.showcase .contacts{font-size:13.5px;color:var(--muted)}
+.showcase .contacts b{color:var(--ink);font-weight:600}
+.showcase .chips{margin-top:4px}
+@media (max-width:860px){
+  .showcase{grid-template-columns:1fr;gap:18px;padding:16px}
+}
 @media (max-width:560px){.gallery .shots{gap:6px}.gallery a{border-radius:8px}}
 /* scroll reveal (only when JS runs and motion is welcome) */
 @media (prefers-reduced-motion:no-preference){
@@ -371,6 +389,32 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
       <p><b>Seeking partners: PULSIFood</b> (FutureFoodS Partnership, Call 3, innovative processing)</p>
       <p>I am coordinating a consortium on PEF-assisted assembly of proteins recovered from food side-streams with polyphenols and fatty acids into clean-label emulsifiers and edible films. Groups and companies interested in joining are welcome to <a href="mailto:ahmed.taha@ftmc.lt?subject=PULSIFood%20partnership">get in touch</a>.</p>
     </div>
+
+    <h3 class="sub">Featured visualization</h3>
+    <article class="showcase" aria-labelledby="docking-title">
+      <div class="player">
+        <video controls playsinline preload="metadata" poster="images/molecular-docking-poster.jpg" aria-label="25-second molecular docking explainer video showing bovine beta-trypsin and benzamidine (PDB 3PTB)">
+          <source src="media/molecular-docking.mp4" type="video/mp4">
+          Your browser does not support embedded MP4 video. Watch or download it from the <a href="https://github.com/A-M-Taha/Molecular-docking-explained" target="_blank" rel="noopener">GitHub repository</a>.
+        </video>
+      </div>
+      <div class="body">
+        <span class="status">Open-source · 25 s · PDB 3PTB</span>
+        <h3 id="docking-title">Molecular Docking Explained</h3>
+        <p>A silent 1080p walkthrough built strictly from real structural data: bovine β-trypsin with benzamidine (+1 cation at pH 7.4). Every pose, affinity, RMSD, and polar contact shown on screen comes directly from <b>AutoDock Vina 1.2.7</b> and is rendered headlessly with ray-traced <b>PyMOL</b>.</p>
+        <div class="metrics" aria-label="Key docking results">
+          <div class="metric"><b>−6.174</b><small>kcal/mol top pose</small></div>
+          <div class="metric"><b>0.373 Å</b><small>RMSD vs crystal</small></div>
+          <div class="metric"><b>9 poses</b><small>22 Å box · exh. 16</small></div>
+        </div>
+        <p class="contacts"><b>Top-pose polar contacts:</b> Ser190 (2.89 Å), Gly219 (2.93 Å), Asp189 (3.00 / 3.03 Å). Pipeline: BioPython, RDKit, Meeko, OpenBabel, Vina, PyMOL, Matplotlib, MoviePy.</p>
+        <div class="chips">
+          <a class="chip primary" href="https://github.com/A-M-Taha/Molecular-docking-explained" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <a class="chip" href="https://github.com/A-M-Taha/Molecular-docking-explained/blob/main/results.json" target="_blank" rel="noopener">results.json ↗</a>
+          <a class="chip" href="https://www.rcsb.org/structure/3PTB" target="_blank" rel="noopener">PDB 3PTB ↗</a>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -627,7 +671,7 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
 
 // Scroll reveal and active nav link
 (function(){
-  var els=document.querySelectorAll('.card,.selected li,.timeline>li,.stats,.callout');
+  var els=document.querySelectorAll('.card,.selected li,.timeline>li,.stats,.callout,.showcase');
   if(!('IntersectionObserver' in window)){return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
   els.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%4)*60)+'ms';io.observe(el);});
