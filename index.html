@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ahmed Taha, PhD</title>
-<meta name="description" content="Ahmed Taha, PhD — Senior Researcher at the Center for Physical Sciences and Technology (FTMC), Vilnius. Food Materials, pulsed electric field and ultrasound processing, emulsions, gels and biodegradable films.">
-<meta property="og:title" content="Ahmed Taha, PhD — Food Materials">
-<meta property="og:description" content="Senior Researcher, FTMC Vilnius. Non-thermal processing (PEF, ultrasound) and the structure and function of food proteins.">
+<title>Ahmed Taha, PhD — Senior Researcher in Food Materials &amp; Non-Thermal Processing</title>
+<meta name="description" content="Ahmed Taha, PhD — Senior Researcher at the Center for Physical Sciences and Technology (FTMC), Vilnius. Food materials, nanosecond pulsed electric fields, power ultrasound, protein biomaterials, biodegradable films, and molecular simulation.">
+<meta property="og:title" content="Ahmed Taha, PhD — Food Materials &amp; Non-Thermal Processing">
+<meta property="og:description" content="Senior Researcher at FTMC Vilnius (29 peer-reviewed articles, 2,793 citations, h-index 23). Non-thermal processing (nsPEF, ultrasound), food proteins, biodegradable films, and molecular simulation.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://a-m-taha.github.io/">
 <meta property="og:image" content="https://a-m-taha.github.io/photo.jpg">
-<meta property="og:image:alt" content="Portrait of Ahmed Taha">
+<meta property="og:image:alt" content="Portrait of Ahmed Taha, PhD">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://a-m-taha.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230f5e66'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='600' fill='%23fff' text-anchor='middle'%3EAT%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230d5c63'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='27' font-weight='600' fill='%23fff' text-anchor='middle'%3EAT%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="photo.jpg">
 <link rel="preload" href="fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/SourceSerif4-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -27,252 +28,647 @@
   "image": "https://a-m-taha.github.io/photo.jpg",
   "knowsLanguage": ["ar", "en"],
   "jobTitle": "Senior Researcher",
-  "worksFor": {"@type": "Organization", "name": "Center for Physical Sciences and Technology (FTMC)"},
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Center for Physical Sciences and Technology (FTMC)",
+    "url": "https://www.ftmc.lt"
+  },
+  "alumniOf": [
+    {"@type": "Organization", "name": "Vilnius University"},
+    {"@type": "Organization", "name": "Huazhong Agricultural University"},
+    {"@type": "Organization", "name": "Alexandria University"}
+  ],
+  "knowsAbout": [
+    "Food Materials",
+    "Nanosecond Pulsed Electric Field",
+    "Power Ultrasound",
+    "Food Protein Chemistry",
+    "Biodegradable Edible Films",
+    "Molecular Dynamics Simulation",
+    "Molecular Docking"
+  ],
   "email": "mailto:ahmed.taha@ftmc.lt",
   "sameAs": [
     "https://orcid.org/0000-0002-2239-291X",
     "https://scholar.google.com/citations?user=A6MyxrwAAAAJ",
     "https://www.researchgate.net/profile/Ahmed-Taha-7",
-    "https://www.linkedin.com/in/ahmed-taha-ba4583117/"
+    "https://www.linkedin.com/in/ahmed-taha-ba4583117/",
+    "https://www.webofscience.com/wos/author/record/1093453",
+    "https://www.scopus.com/authid/detail.uri?authorId=57203782032",
+    "https://github.com/A-M-Taha"
   ]
 }
 </script>
 <style>
 :root{
-  --bg:#fbfaf7; --surface:#ffffff; --ink:#1c2226; --muted:#5b666d; --line:#e4e1da;
-  --accent:#0f5e66; --accent-soft:#e3efef; --gold:#9a6b12; --gold-soft:#f6ecd7;
-  --radius:12px; --max:1040px;
-  --cta-bg:#0f5e66; --cta-ink:#fbfaf7; --cta-chip-bg:#fbfaf7; --cta-chip-ink:#0f5e66;
+  --bg:#f9f8f4;
+  --surface:#ffffff;
+  --surface-alt:#f1f5f5;
+  --ink:#161e22;
+  --ink-soft:#2d3940;
+  --muted:#526068;
+  --line:#e2dfd7;
+  --line-strong:#cfc9bc;
+  --accent:#0d5c63;
+  --accent-hover:#09464c;
+  --accent-soft:#e1f0f0;
+  --gold:#94630d;
+  --gold-soft:#f7ecd5;
+  --cta-bg:#0c4d53;
+  --cta-ink:#fbfaf7;
+  --cta-chip-bg:#fbfaf7;
+  --cta-chip-ink:#0c4d53;
+  --shadow-sm:0 2px 10px -4px rgba(13,44,48,.08);
+  --shadow-md:0 16px 36px -22px rgba(13,44,48,.22);
+  --radius:14px;
+  --max:1080px;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#111517; --surface:#171d20; --ink:#e7ecee; --muted:#9aa7ad; --line:#263035;
-    --accent:#5fc2c9; --accent-soft:#16343a; --gold:#e0b45c; --gold-soft:#3a2e15;
-    --cta-bg:#173c42; --cta-ink:#e7ecee; --cta-chip-bg:#5fc2c9; --cta-chip-ink:#111517;
+    --bg:#0f1417;
+    --surface:#161d21;
+    --surface-alt:#132126;
+    --ink:#e9eff1;
+    --ink-soft:#cfd9de;
+    --muted:#9aa9b1;
+    --line:#243036;
+    --line-strong:#34454e;
+    --accent:#5ec4cb;
+    --accent-hover:#7ed6dc;
+    --accent-soft:#15343b;
+    --gold:#e4b860;
+    --gold-soft:#352912;
+    --cta-bg:#14383e;
+    --cta-ink:#eef4f5;
+    --cta-chip-bg:#5ec4cb;
+    --cta-chip-ink:#0f1417;
+    --shadow-sm:0 2px 12px -4px rgba(0,0,0,.35);
+    --shadow-md:0 18px 38px -20px rgba(0,0,0,.55);
   }
 }
 :root[data-theme="dark"]{
-  --bg:#111517; --surface:#171d20; --ink:#e7ecee; --muted:#9aa7ad; --line:#263035;
-  --accent:#5fc2c9; --accent-soft:#16343a; --gold:#e0b45c; --gold-soft:#3a2e15;
-    --cta-bg:#173c42; --cta-ink:#e7ecee; --cta-chip-bg:#5fc2c9; --cta-chip-ink:#111517;
+  --bg:#0f1417;
+  --surface:#161d21;
+  --surface-alt:#132126;
+  --ink:#e9eff1;
+  --ink-soft:#cfd9de;
+  --muted:#9aa9b1;
+  --line:#243036;
+  --line-strong:#34454e;
+  --accent:#5ec4cb;
+  --accent-hover:#7ed6dc;
+  --accent-soft:#15343b;
+  --gold:#e4b860;
+  --gold-soft:#352912;
+  --cta-bg:#14383e;
+  --cta-ink:#eef4f5;
+  --cta-chip-bg:#5ec4cb;
+  --cta-chip-ink:#0f1417;
+  --shadow-sm:0 2px 12px -4px rgba(0,0,0,.35);
+  --shadow-md:0 18px 38px -20px rgba(0,0,0,.55);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:400 16px/1.68 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.2;margin:0}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
-
-/* nav */
-nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
-nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:var(--ink);white-space:nowrap}
-nav .links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
-nav .links::-webkit-scrollbar{display:none}
-nav .links a{color:var(--muted);font-size:14px;white-space:nowrap}
-nav .links a:hover{color:var(--ink);text-decoration:none}
-#theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;width:34px;height:34px;cursor:pointer;flex:none;font-size:15px}
-
-/* hero */
-header.hero{padding:56px 0 40px}
-.hero .grid{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
-.avatar{position:relative;width:168px;height:168px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center;overflow:hidden;border:4px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
-.avatar span{font-family:"Source Serif 4",Georgia,serif;font-size:56px;color:var(--accent)}
-.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero h1{font-size:clamp(34px,5vw,48px)}
-.hero .role{font-size:18px;margin:8px 0 2px}
-.hero .org{color:var(--muted);margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
-.chip:hover{border-color:var(--accent);text-decoration:none}
-.chip.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
-.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:40px}
-.stat{background:var(--surface);padding:16px 12px;text-align:center}
-.stat b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:28px;font-weight:600;color:var(--accent)}
-.stat small{color:var(--muted);font-size:13px}
-
-/* sections */
-section{padding:44px 0;border-top:1px solid var(--line)}
-section h2{font-size:28px;margin-bottom:22px}
-.lead{font-size:17px;max-width:760px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-.card h3{font-size:17px;margin-bottom:6px}
-.card p{margin:0;color:var(--muted);font-size:15px}
-
-.timeline{list-style:none;margin:0;padding:0}
-.timeline li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px dashed var(--line)}
-.timeline li:last-child{border-bottom:0}
-.when{color:var(--muted);font-size:14px;padding-top:2px}
-.timeline h3{font-size:18px}
-.timeline .where{color:var(--muted);margin:2px 0 6px}
-.timeline ul{margin:6px 0 0;padding-left:18px;color:var(--ink)}
-.timeline ul li{display:list-item;padding:2px 0;border:0;font-size:15px}
-
-/* publications */
-.pubtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
-.filter{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
-.filter[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
-.filter .n{opacity:.7;margin-left:4px}
-#q{margin-left:auto;min-width:200px;flex:1 1 200px;max-width:280px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:7px 10px;font:inherit;font-size:14px}
-.pubs{list-style:none;margin:0;padding:0}
-.pubs li{padding:12px 0 12px 64px;position:relative;border-bottom:1px solid var(--line);font-size:15px}
-.pubs li[hidden]{display:none}
-.pubs .yr{position:absolute;left:0;top:13px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-.pubs .title{font-weight:500}
-.pubs .me{font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
-.pubs i{color:var(--muted)}
-.badge{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--gold-soft);color:var(--gold);font-weight:600;margin-left:6px;vertical-align:1px}
-.doi{font-size:13px;margin-left:6px;white-space:nowrap}
-.empty{color:var(--muted);padding:12px 0}
-h3.sub{font-size:20px;margin:34px 0 10px}
-
-.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.plain{margin:0;padding-left:18px}
-.plain li{padding:4px 0}
-.muted{color:var(--muted)}
-
-/* focus, selected papers, projects */
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.18;margin:0;letter-spacing:-.015em}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
-.selected{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:0 0 30px;padding:0;list-style:none}
-.selected li{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
-.selected .meta{font-size:13px;color:var(--muted)}
-.selected .ptitle{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:16px;line-height:1.3;color:var(--ink)}
-.selected .why{margin:0;font-size:14.5px;color:var(--muted);flex:1}
-.selected .doi{margin-left:0}
-.status{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
-.status.writing{background:var(--gold-soft);color:var(--gold)}
-#projects .card{display:flex;flex-direction:column}
-#projects .card .status{margin-top:auto;align-self:flex-start}
-#projects .card p:last-of-type{margin-bottom:12px}
-.card .how{margin-top:8px;font-size:13.5px}
-.callout{margin-top:22px;padding:16px 18px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--accent-soft)}
-.callout p{margin:0}
-.callout p+p{margin-top:6px}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.muted{color:var(--muted)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;top:-60px;left:16px;z-index:100;background:var(--accent);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:14px;font-weight:600;transition:top .15s ease}
+.skip:focus{top:12px;text-decoration:none}
 
-@media (max-width:760px){
-  .hero .grid{grid-template-columns:1fr;gap:20px}
-  .avatar{width:120px;height:120px}
-  .avatar span{font-size:40px}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .stats .stat:last-child{grid-column:span 2}
-  .timeline li{grid-template-columns:1fr;gap:4px}
-  .two{grid-template-columns:1fr}
-  .pubs li{padding-left:0}
-  .pubs .yr{position:static;display:block;margin-bottom:2px}
-  #q{max-width:none;margin-left:0}
-  nav .brand{display:none}
+/* ---------- navigation ---------- */
+nav{
+  position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
 }
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav .brand{
+  font-family:"Source Serif 4",Georgia,serif;
+  font-weight:600;font-size:17px;color:var(--ink);
+  white-space:nowrap;display:inline-flex;align-items:center;gap:9px;
+}
+nav .brand:hover{text-decoration:none}
+nav .monogram{
+  width:28px;height:28px;border-radius:8px;
+  background:var(--accent);color:var(--bg);
+  display:grid;place-items:center;
+  font-size:13px;font-weight:600;letter-spacing:.02em;
+}
+nav .links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{
+  position:relative;color:var(--muted);font-size:14px;font-weight:500;
+  white-space:nowrap;padding:6px 0;transition:color .15s ease;
+}
+nav .links a:hover,nav .links a[aria-current="true"]{color:var(--ink);text-decoration:none}
+nav .links a[aria-current="true"]::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  border-radius:2px;background:var(--accent);
+}
+#theme{
+  background:var(--surface);border:1px solid var(--line);color:var(--muted);
+  border-radius:9px;width:36px;height:36px;cursor:pointer;flex:none;
+  display:grid;place-items:center;transition:border-color .15s ease,color .15s ease;
+}
+#theme:hover{border-color:var(--accent);color:var(--ink)}
+#theme svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--gold));pointer-events:none;transition:width .08s linear}
 
-/* ---------- visual refresh ---------- */
-header.hero{position:relative;overflow:hidden;padding:72px 0 48px;
-  background:radial-gradient(900px 420px at 88% -12%,var(--accent-soft),transparent 70%),
-             radial-gradient(700px 320px at -5% 115%,var(--gold-soft),transparent 70%)}
+/* ---------- hero ---------- */
+header.hero{
+  position:relative;overflow:hidden;
+  padding:64px 0 48px;
+  background:
+    radial-gradient(860px 420px at 90% -15%,var(--accent-soft),transparent 70%),
+    radial-gradient(640px 320px at -8% 112%,var(--gold-soft),transparent 72%);
+}
 header.hero .wrap{position:relative;z-index:1}
-.hero .wave{position:absolute;z-index:0;right:-40px;top:26px;width:min(44vw,540px);height:96px;opacity:.28;pointer-events:none}
-.hero .wave path{fill:none;stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-.avatar{box-shadow:0 0 0 1px var(--line),0 0 0 8px var(--accent-soft),0 18px 40px -18px rgba(15,94,102,.45)}
-.hero .tagline{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(18px,2.1vw,21px);line-height:1.45;color:var(--ink);max-width:620px;margin:14px 0 12px}
-.hero .role{color:var(--accent);font-weight:600;letter-spacing:.01em}
-.stats{box-shadow:0 12px 30px -22px rgba(0,0,0,.35)}
-.stat b{font-size:32px}
-/* section headings */
-section h2::before{content:"";display:block;width:40px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--gold));margin-bottom:14px}
-section.alt{background:color-mix(in srgb,var(--accent-soft) 38%,var(--bg))}
-section{padding:64px 0}
-/* cards */
-.card,.selected li{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
-.card:hover,.selected li:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(0,0,0,.4);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
-.ico{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--accent-soft);color:var(--accent);margin-bottom:12px}
-.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-/* timeline with rail */
-.timeline>li{position:relative;border-bottom:0;padding:14px 0}
-.timeline>li::before{content:"";position:absolute;left:169px;top:0;bottom:0;width:2px;background:var(--line)}
-.timeline>li:first-child::before{top:22px}
-.timeline>li:last-child::before{bottom:calc(100% - 22px)}
-.timeline>li::after{content:"";position:absolute;left:164px;top:20px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
-.timeline>li:first-child::after{background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
-.timeline>li>div:last-child{padding-left:16px}
-section.alt .timeline>li::after{background:color-mix(in srgb,var(--accent-soft) 38%,var(--bg))}
-section.alt .timeline>li:first-child::after{background:var(--accent)}
-/* nav */
-nav .links a{position:relative;padding:4px 0}
-nav .links a[aria-current="true"]{color:var(--ink)}
-nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--accent)}
-/* contact panel */
-.cta{position:relative;overflow:hidden;background:var(--cta-bg);color:var(--cta-ink);border-radius:20px;padding:40px 40px 64px;border:1px solid color-mix(in srgb,var(--cta-ink) 12%,transparent)}
-.cta h2{color:var(--cta-ink)}
-.cta h2::before{background:var(--cta-ink);opacity:.7}
-.cta .lead{color:var(--cta-ink);opacity:.92}
-.cta .chip{background:transparent;color:var(--cta-ink);border-color:color-mix(in srgb,var(--cta-ink) 45%,transparent)}
-.cta .chip.primary{background:var(--cta-chip-bg);color:var(--cta-chip-ink);border-color:var(--cta-chip-bg)}
-.cta .muted{color:var(--cta-ink);opacity:.78}
-.cta .wave{position:absolute;right:-30px;bottom:-6px;width:min(60%,560px);height:56px;opacity:.2;pointer-events:none}
-.cta .wave path{fill:none;stroke:var(--cta-ink);stroke-width:2;vector-effect:non-scaling-stroke}
-.cta>*{position:relative}
-.cta>.wave{position:absolute}
-.cta a:not(.chip){color:var(--cta-ink);text-decoration:underline}
-/* figures */
-.gallery{margin:34px 0 0}
-.gallery .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:780px}
-.gallery a{display:block;border-radius:var(--radius);overflow:hidden;background:#111;border:1px solid var(--line)}
-.gallery img{display:block;width:100%;height:auto;aspect-ratio:367/436;object-fit:cover;transition:transform .35s ease}
-.gallery a:hover img{transform:scale(1.04)}
-.gallery figcaption{max-width:780px;margin-top:10px;font-size:14px;color:var(--muted)}
-.gallery figcaption b{color:var(--ink);font-weight:600}
-.thumb{display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;margin:-4px 0 14px}
-.thumb img{display:block;width:100%;max-width:234px;height:auto}
-#projects .card.feature .body{display:flex;flex-direction:column;flex:1}
-@media (min-width:900px){
-  #projects .card.feature{grid-column:span 2;flex-direction:row;gap:20px}
-  #projects .card.feature .thumb{margin:0;flex:0 0 44%}
+.hero .wave{
+  position:absolute;z-index:0;right:-32px;top:24px;
+  width:min(45vw,560px);height:96px;opacity:.24;pointer-events:none;
 }
+.hero .wave path{fill:none;stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.hero-grid{display:grid;grid-template-columns:auto 1fr;gap:38px;align-items:center}
+.avatar-col{display:flex;flex-direction:column;align-items:center;gap:12px}
+.avatar{
+  position:relative;width:176px;height:176px;border-radius:50%;
+  background:var(--accent-soft);display:grid;place-items:center;overflow:hidden;
+  border:4px solid var(--surface);
+  box-shadow:0 0 0 1px var(--line),0 0 0 9px var(--accent-soft),0 20px 44px -20px rgba(13,92,99,.45);
+}
+.avatar span{font-family:"Source Serif 4",Georgia,serif;font-size:56px;color:var(--accent)}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 15%}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:13px;font-weight:500;color:var(--accent);
+  background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);
+  padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(34px,4.8vw,50px);letter-spacing:-.025em}
+.hero .role{font-size:18px;font-weight:600;color:var(--accent);margin:8px 0 0}
+.hero .tagline{
+  font-family:"Source Serif 4",Georgia,serif;
+  font-size:clamp(18px,2vw,21px);line-height:1.45;
+  color:var(--ink-soft);max-width:650px;margin:12px 0 10px;
+}
+.hero .org{color:var(--muted);font-size:14.5px;margin:0;line-height:1.55}
+
+/* buttons & chips */
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 16px;border-radius:10px;font-size:14.5px;font-weight:500;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  cursor:pointer;font-family:inherit;line-height:1.2;
+  transition:border-color .15s ease,background .15s ease,transform .15s ease,box-shadow .15s ease;
+}
+.btn:hover{border-color:var(--accent);text-decoration:none;transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.btn.primary:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.btn.subtle{padding:8px 11px;font-size:13.5px;color:var(--muted)}
+.btn.subtle:hover{color:var(--ink)}
+.btn svg,.chip svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.profiles{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 11px;border:1px solid var(--line);border-radius:999px;
+  background:color-mix(in srgb,var(--surface) 88%,transparent);
+  color:var(--ink-soft);font-size:13.5px;font-weight:500;
+  transition:border-color .15s ease,color .15s ease,background .15s ease;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);background:var(--surface);text-decoration:none}
+
+/* metrics dashboard */
+.stats-shell{margin-top:38px}
+.stats{
+  display:grid;grid-template-columns:repeat(6,1fr);gap:1px;
+  background:var(--line);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-md);
+}
+.stat{background:var(--surface);padding:18px 12px;text-align:center;transition:background .15s ease}
+.stat:hover{background:color-mix(in srgb,var(--accent-soft) 28%,var(--surface))}
+.stat b{
+  display:block;font-family:"Source Serif 4",Georgia,serif;
+  font-size:clamp(26px,3vw,32px);font-weight:600;color:var(--accent);
+  line-height:1.15;font-variant-numeric:tabular-nums;
+}
+.stat small{display:block;color:var(--muted);font-size:12.5px;margin-top:4px;line-height:1.3}
+.stats-note{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;
+  margin-top:10px;padding:0 4px;font-size:13px;color:var(--muted);
+}
+.stats-note a{font-weight:500}
+
+/* ---------- sections ---------- */
+section{padding:68px 0;border-top:1px solid var(--line)}
+section.alt{background:var(--surface-alt)}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:26px}
+section h2{font-size:clamp(26px,3vw,31px);margin:0}
+section h2::before{
+  content:"";display:block;width:42px;height:3px;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent),var(--gold));margin-bottom:13px;
+}
+.sec-sub{color:var(--muted);font-size:15px;margin:0;max-width:620px}
+h3.sub{font-size:20px;margin:40px 0 14px;display:flex;align-items:center;gap:10px}
+h3.sub .count-pill{
+  font-family:Inter,sans-serif;font-size:12.5px;font-weight:600;
+  color:var(--accent);background:var(--accent-soft);
+  padding:2px 9px;border-radius:999px;font-variant-numeric:tabular-nums;
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:32px;align-items:start}
+.lead{font-size:16.5px;line-height:1.72;color:var(--ink-soft);margin:0 0 14px}
+.lead:last-child{margin-bottom:0}
+.profile-box{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow-sm);
+}
+.profile-box h3{font-size:17px;margin-bottom:12px;color:var(--ink)}
+.kv{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kv li{padding-top:10px;border-top:1px dashed var(--line);font-size:14.5px}
+.kv li:first-child{padding-top:0;border-top:0}
+.kv .k{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);margin-bottom:2px}
+.kv .v{color:var(--ink-soft)}
+
+/* research grid (12-column balanced bento: 3 + 4 = 7 with zero orphan!) */
+.research-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.research-grid .card{grid-column:span 4}
+.research-grid .card.row2{grid-column:span 3}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{
+  transform:translateY(-3px);
+  box-shadow:var(--shadow-md);
+  border-color:color-mix(in srgb,var(--accent) 45%,var(--line));
+}
+.card h3{font-size:17.5px;margin-bottom:7px;line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.ico{
+  display:grid;place-items:center;width:42px;height:42px;border-radius:11px;
+  background:var(--accent-soft);color:var(--accent);margin-bottom:14px;
+}
+.ico svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* gallery & lightbox */
+.gallery{margin:36px 0 0;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.gallery-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:14px}
+.gallery-head b{font-family:"Source Serif 4",Georgia,serif;font-size:18px;color:var(--ink)}
+.gallery-head span{font-size:13.5px;color:var(--muted)}
+.gallery .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.shot-btn{
+  position:relative;display:block;width:100%;padding:0;margin:0;
+  border:1px solid var(--line);border-radius:11px;overflow:hidden;
+  background:#111;cursor:zoom-in;text-align:left;
+}
+.shot-btn img{display:block;width:100%;height:auto;aspect-ratio:367/436;object-fit:cover;transition:transform .35s ease}
+.shot-btn:hover img{transform:scale(1.04)}
+.shot-cap{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:22px 12px 10px;
+  background:linear-gradient(to top,rgba(10,16,19,.84),transparent);
+  color:#f5f7f8;font-size:13px;font-weight:500;
+}
+.gallery figcaption{margin-top:12px;font-size:14px;color:var(--muted)}
+
+.lightbox{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(10,15,18,.88);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;padding:24px;
+}
+.lightbox[hidden]{display:none}
+.lb-inner{position:relative;max-width:min(92vw,720px);display:flex;flex-direction:column;align-items:center;gap:12px}
+.lb-inner img{max-height:78vh;max-width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.15);box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.lb-caption{color:#e7eef0;font-size:14.5px;text-align:center}
+.lb-controls{display:flex;gap:10px;align-items:center}
+.lb-btn{
+  background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.22);
+  border-radius:9px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer;
+}
+.lb-btn:hover{background:rgba(255,255,255,.22)}
+
+/* methods matrix */
+.methods-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.method-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.method-group h4{
+  font-family:"Source Serif 4",Georgia,serif;font-size:16.5px;font-weight:600;
+  margin:0 0 11px;color:var(--ink);display:flex;align-items:center;gap:8px;
+}
+.method-group h4::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{
+  display:inline-block;padding:4px 10px;border-radius:8px;
+  background:var(--bg);border:1px solid var(--line);
+  font-size:13.5px;color:var(--ink-soft);line-height:1.35;
+}
+
+/* projects */
+#projects .cards{grid-template-columns:repeat(6,1fr)}
+#projects .card{display:flex;flex-direction:column;grid-column:span 3}
+#projects .card.companion{grid-column:span 2}
+#projects .card .how{margin-top:8px;font-size:13.5px;color:var(--muted)}
+#projects .card .status{margin-top:auto;padding-top:14px;display:flex;align-items:center}
+.pill{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);white-space:nowrap;
+}
+.pill.writing{background:var(--gold-soft);color:var(--gold)}
+.pill.neutral{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.thumb{
+  display:grid;place-items:center;background:#ffffff;color:#161e22;
+  border:1px solid var(--line);border-radius:10px;padding:10px;
+}
+.thumb img{display:block;width:100%;max-width:250px;height:auto}
+#projects .card.feature{grid-column:span 4;flex-direction:row;gap:22px;align-items:stretch}
+#projects .card.feature .thumb{flex:0 0 42%;margin:0}
+#projects .card.feature .body{display:flex;flex-direction:column;flex:1}
+
+/* grants */
+.grants{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.grant{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px 18px;display:flex;flex-direction:column;gap:6px;
+}
+.grant-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.grant-yr{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:500}
+.grant h4{font-family:"Source Serif 4",Georgia,serif;font-size:17px;font-weight:600;margin:0;color:var(--ink)}
+.grant .funder{font-size:13.5px;color:var(--accent);font-weight:500;margin:0}
+.grant p{font-size:14px;color:var(--muted);margin:0;line-height:1.55}
+
+.callout{
+  margin-top:18px;padding:18px 22px;
+  border:1px solid color-mix(in srgb,var(--accent) 55%,var(--line));
+  border-left:4px solid var(--accent);
+  border-radius:var(--radius);background:var(--accent-soft);
+}
+.callout p{margin:0;font-size:15px}
+.callout p+p{margin-top:6px;color:var(--ink-soft)}
+
 /* featured video showcase */
-.showcase{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:20px;box-shadow:0 12px 30px -22px rgba(0,0,0,.35)}
-.showcase .player{position:relative;border-radius:10px;overflow:hidden;background:#0e1621;border:1px solid var(--line);aspect-ratio:16/9}
+.showcase{
+  display:grid;grid-template-columns:1.18fr 1fr;gap:28px;align-items:center;
+  background:var(--surface);border:1px solid var(--line);
+  border-top:3px solid var(--accent);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow-md);
+}
+.showcase .player{
+  position:relative;border-radius:10px;overflow:hidden;
+  background:#0e1621;border:1px solid var(--line);aspect-ratio:16/9;
+}
 .showcase video{display:block;width:100%;height:100%;object-fit:cover}
 .showcase .body{display:flex;flex-direction:column;gap:10px}
-.showcase .body h3{font-size:21px;line-height:1.25}
-.showcase .body p{margin:0;font-size:15px;color:var(--muted)}
-.showcase .body .status{align-self:flex-start}
+.showcase .body h3{font-size:22px;line-height:1.22}
+.showcase .body p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
 .showcase .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:2px}
-.showcase .metric{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px 10px}
-.showcase .metric b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:18px;font-weight:600;color:var(--accent);line-height:1.2;font-variant-numeric:tabular-nums}
+.showcase .metric{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 11px}
+.showcase .metric b{
+  display:block;font-family:"Source Serif 4",Georgia,serif;font-size:18px;
+  font-weight:600;color:var(--accent);line-height:1.2;font-variant-numeric:tabular-nums;
+}
 .showcase .metric small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
 .showcase .contacts{font-size:13.5px;color:var(--muted)}
 .showcase .contacts b{color:var(--ink);font-weight:600}
-.showcase .chips{margin-top:4px}
-@media (max-width:860px){
-  .showcase{grid-template-columns:1fr;gap:18px;padding:16px}
+.showcase .actions{margin-top:4px;gap:8px}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0}
+.timeline>li{
+  position:relative;display:grid;grid-template-columns:162px 1fr;gap:24px;
+  padding:16px 0;
 }
-@media (max-width:560px){.gallery .shots{gap:6px}.gallery a{border-radius:8px}}
-/* scroll reveal (only when JS runs and motion is welcome) */
+.timeline>li::before{content:"";position:absolute;left:174px;top:0;bottom:0;width:2px;background:var(--line)}
+.timeline>li:first-child::before{top:24px}
+.timeline>li:last-child::before{bottom:calc(100% - 24px)}
+.timeline>li::after{
+  content:"";position:absolute;left:169px;top:22px;width:10px;height:10px;
+  border-radius:50%;background:var(--bg);border:2px solid var(--accent);
+}
+section.alt .timeline>li::after{background:var(--surface-alt)}
+.timeline>li:first-child::after{background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
+.timeline>li>div:last-child{padding-left:18px}
+.when{color:var(--muted);font-size:13.5px;font-weight:500;padding-top:3px;font-variant-numeric:tabular-nums}
+.timeline h3{font-size:18.5px;display:inline}
+.loc{
+  display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;
+  font-family:Inter,sans-serif;font-size:12px;font-weight:500;
+  color:var(--muted);background:var(--surface);border:1px solid var(--line);vertical-align:1px;
+}
+.timeline .where{color:var(--muted);font-size:14.5px;margin:3px 0 6px}
+.timeline ul{margin:6px 0 0;padding-left:18px;color:var(--ink-soft)}
+.timeline ul li{padding:2px 0;font-size:14.5px}
+
+/* publications */
+.impact-banner{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 20px;margin-bottom:28px;box-shadow:var(--shadow-sm);
+}
+.impact-items{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:center}
+.impact-item b{
+  font-family:"Source Serif 4",Georgia,serif;font-size:21px;font-weight:600;
+  color:var(--accent);font-variant-numeric:tabular-nums;margin-right:6px;
+}
+.impact-item span{font-size:13.5px;color:var(--muted)}
+.selected{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0 0 34px;padding:0;list-style:none}
+.selected li{
+  background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);
+  border-radius:var(--radius);padding:18px 20px;display:flex;flex-direction:column;gap:8px;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.selected li:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.selected .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.selected .ptitle{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:17px;line-height:1.32;color:var(--ink)}
+.selected .why{margin:0;font-size:14.5px;color:var(--muted);flex:1;line-height:1.58}
+.selected .doi{margin-left:0;align-self:flex-start}
+
+.pubtools{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:12px}
+.filter{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;font-weight:500;
+  cursor:pointer;transition:border-color .15s ease,background .15s ease,color .15s ease;
+}
+.filter:hover{border-color:var(--accent);color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.filter .n{opacity:.72;margin-left:5px;font-variant-numeric:tabular-nums;font-size:12.5px}
+.search-wrap{position:relative;margin-left:auto;flex:1 1 220px;max-width:290px}
+#q{
+  width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:9px;padding:7px 32px 7px 12px;font:inherit;font-size:14px;
+}
+#q:focus{border-color:var(--accent)}
+#q-clear{
+  position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  background:none;border:0;color:var(--muted);cursor:pointer;
+  width:24px;height:24px;border-radius:6px;font-size:15px;display:grid;place-items:center;
+}
+#q-clear[hidden]{display:none}
+#q-clear:hover{color:var(--ink);background:var(--bg)}
+.pub-status{font-size:13.5px;color:var(--muted);margin:0 0 12px;font-variant-numeric:tabular-nums}
+
+.pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pubs li{
+  padding:14px 0 14px 68px;position:relative;
+  border-bottom:1px solid var(--line);font-size:15px;line-height:1.62;
+  transition:background .15s ease;
+}
+.pubs li[hidden]{display:none}
+.pubs .yr{
+  position:absolute;left:0;top:15px;font-size:12.5px;font-weight:600;
+  color:var(--accent);background:var(--accent-soft);
+  padding:1px 8px;border-radius:6px;font-variant-numeric:tabular-nums;
+}
+.pubs .title{font-weight:500;color:var(--ink)}
+.pubs .me{font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.pubs i{color:var(--muted)}
+.badge{
+  display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;
+  background:var(--gold-soft);color:var(--gold);font-weight:600;margin-left:5px;vertical-align:1px;
+}
+.badge.first{background:var(--accent-soft);color:var(--accent)}
+.pub-actions{display:inline-flex;align-items:center;gap:6px;margin-left:6px;vertical-align:baseline}
+.doi{
+  display:inline-flex;align-items:center;font-size:12.5px;font-weight:500;
+  padding:1px 8px;border-radius:6px;border:1px solid color-mix(in srgb,var(--accent) 32%,var(--line));
+  background:var(--surface);color:var(--accent);white-space:nowrap;
+}
+.doi:hover{background:var(--accent-soft);text-decoration:none}
+.cite-btn{
+  display:inline-flex;align-items:center;font:inherit;font-size:12px;font-weight:500;
+  padding:1px 7px;border-radius:6px;border:1px solid var(--line);
+  background:transparent;color:var(--muted);cursor:pointer;white-space:nowrap;
+}
+.cite-btn:hover{border-color:var(--accent);color:var(--ink)}
+.cite-btn.copied{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.empty{color:var(--muted);padding:18px 0;font-size:15px}
+
+/* two-col cards & service */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.panel h3{font-size:19px;margin-bottom:12px}
+.plain{margin:0;padding-left:18px}
+.plain li{padding:5px 0;font-size:15px;color:var(--ink-soft)}
+.plain li b{color:var(--ink)}
+.editorial-cards{display:grid;gap:10px;margin-bottom:16px}
+.ed-card{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:12px 14px;border-radius:10px;
+  background:var(--bg);border:1px solid var(--line);border-left:3px solid var(--accent);
+}
+.ed-card strong{display:block;font-size:15px;color:var(--ink)}
+.ed-card span{font-size:13px;color:var(--muted)}
+.ed-yr{font-size:12.5px;font-weight:600;color:var(--accent);white-space:nowrap;font-variant-numeric:tabular-nums}
+.award-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.award-list li{display:grid;grid-template-columns:76px 1fr;gap:10px;font-size:14.5px;color:var(--ink-soft);align-items:baseline}
+.award-list .ayr{font-size:12.5px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+
+/* contact panel */
+.cta{
+  position:relative;overflow:hidden;
+  background:var(--cta-bg);color:var(--cta-ink);
+  border-radius:20px;padding:42px 42px 58px;
+  border:1px solid color-mix(in srgb,var(--cta-ink) 14%,transparent);
+  box-shadow:var(--shadow-md);
+}
+.cta h2{color:var(--cta-ink)}
+.cta h2::before{background:var(--cta-ink);opacity:.7}
+.cta .lead{color:var(--cta-ink);opacity:.92;max-width:680px;margin-top:12px}
+.cta .btn{background:transparent;color:var(--cta-ink);border-color:color-mix(in srgb,var(--cta-ink) 45%,transparent)}
+.cta .btn:hover{background:color-mix(in srgb,var(--cta-ink) 12%,transparent);border-color:var(--cta-ink)}
+.cta .btn.primary{background:var(--cta-chip-bg);color:var(--cta-chip-ink);border-color:var(--cta-chip-bg)}
+.cta .btn.primary:hover{opacity:.94}
+.cta .muted{color:var(--cta-ink);opacity:.8}
+.cta .wave{position:absolute;right:-30px;bottom:-6px;width:min(62%,580px);height:56px;opacity:.2;pointer-events:none}
+.cta .wave path{fill:none;stroke:var(--cta-ink);stroke-width:2;vector-effect:non-scaling-stroke}
+.cta>*{position:relative}
+.cta>.wave{position:absolute}
+
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* scroll reveal */
 @media (prefers-reduced-motion:no-preference){
-  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
   .js .rv.in{opacity:1;transform:none}
 }
-@media print{.js .rv{opacity:1!important;transform:none!important}}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .research-grid .card,.research-grid .card.row2{grid-column:span 6}
+  .research-grid .card:last-child{grid-column:1/-1}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  #projects .cards{grid-template-columns:repeat(2,1fr)}
+  #projects .card,#projects .card.companion,#projects .card.feature{grid-column:span 1;flex-direction:column}
+  #projects .card.feature .thumb{flex:none}
+  .showcase{grid-template-columns:1fr;gap:20px}
+}
 @media (max-width:760px){
   header.hero{padding:44px 0 36px}
-  .hero .wave{top:auto;bottom:150px;width:120vw;opacity:.18}
+  .hero .wave{top:auto;bottom:140px;width:120vw;opacity:.16}
+  .hero-grid{grid-template-columns:1fr;gap:22px}
+  .avatar-col{align-items:flex-start}
+  .avatar{width:124px;height:124px}
+  .avatar span{font-size:40px}
+  .stats{grid-template-columns:repeat(2,1fr)}
   section{padding:48px 0}
-  .timeline>li{padding-left:22px}
+  .research-grid .card,.research-grid .card.row2,.research-grid .card:last-child{grid-column:1/-1}
+  .cards,#projects .cards,.methods-grid,.grants,.selected,.two{grid-template-columns:1fr}
+  #projects .card,#projects .card.companion,#projects .card.feature{grid-column:auto}
+  .gallery{padding:16px}
+  .gallery .shots{gap:8px}
+  .shot-cap{font-size:11.5px;padding:16px 8px 6px}
+  .timeline>li{grid-template-columns:1fr;gap:4px;padding-left:22px}
   .timeline>li::before{left:5px}
-  .timeline>li::after{left:0}
+  .timeline>li::after{left:0;top:21px}
   .timeline>li>div:last-child{padding-left:0}
-  .cta{padding:28px 22px;border-radius:16px}
+  .pubs li{padding-left:0}
+  .pubs .yr{position:static;display:inline-block;margin:0 8px 4px 0}
+  .search-wrap{max-width:none;margin-left:0;flex:1 1 100%}
+  nav .brand span:not(.monogram){display:none}
+  nav .links{padding-right:18px;-webkit-mask-image:linear-gradient(to right,#000 86%,transparent);mask-image:linear-gradient(to right,#000 86%,transparent)}
+  .cta{padding:28px 22px 44px;border-radius:16px}
+}
+
+/* ---------- print ---------- */
+@media print{
+  nav,.skip,.hero .wave,.cta .wave,.pubtools,#theme,.cite-btn,.showcase video{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  section{padding:18pt 0;border-color:#ccc}
+  .card,.panel,.grant,.selected li,.stats,.cta{box-shadow:none!important;background:#fff!important;color:#000!important;border-color:#ccc!important}
+  .js .rv{opacity:1!important;transform:none!important}
 }
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add("js")</script>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav>
+<nav aria-label="Primary navigation">
   <div class="wrap">
-    <a class="brand" href="#top">Ahmed Taha</a>
+    <a class="brand" href="#top"><span class="monogram" aria-hidden="true">AT</span><span>Ahmed Taha</span></a>
     <div class="links">
       <a href="#about">About</a>
       <a href="#research">Research</a>
@@ -283,111 +679,277 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
       <a href="#service">Service</a>
       <a href="#contact">Contact</a>
     </div>
-    <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <button id="theme" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+      <svg id="theme-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
   </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 </nav>
 
 <header class="hero" id="top">
   <svg class="wave" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H40 V22 H58 V70 H100 V22 H118 V70 H160 V22 H178 V70 H220 V22 H238 V70 H280 Q290 40 300 70 T320 70 T340 70 T360 70 T380 70 T400 70 T420 70 T440 70 T460 70 T480 70 T500 70 T520 70 T540 70 T560 70 T580 70 T600 70 T620 70 T640 70 T660 70 T680 70 T700 70"/></svg>
   <div class="wrap">
-    <div class="grid">
-      <div class="avatar">
-        <span>AT</span>
-        <!-- Upload a square photo named photo.jpg to the same repository and it will appear here -->
-        <img src="photo.jpg" alt="Portrait of Ahmed Taha" onerror="this.remove()">
+    <div class="hero-grid">
+      <div class="avatar-col">
+        <div class="avatar">
+          <span>AT</span>
+          <img src="photo.jpg" alt="Portrait of Ahmed Taha, PhD" width="176" height="176" onerror="this.remove()">
+        </div>
       </div>
       <div>
+        <div class="eyebrow"><span class="dot" aria-hidden="true"></span>FTMC Bioelectrics Laboratory · Vilnius, Lithuania</div>
         <h1>Ahmed Taha, PhD</h1>
-        <p class="role">Senior Researcher · Food Materials</p>
-        <p class="tagline">I use electric pulses and ultrasound to reshape food proteins, and turn them into better emulsions, gels and biodegradable films.</p>
-        <p class="org">Bioelectrics Laboratory, Department of Functional Materials and Electronics<br>Center for Physical Sciences and Technology (FTMC), Vilnius, Lithuania</p>
-        <div class="chips">
-          <a class="chip primary" href="mailto:ahmed.taha@ftmc.lt">✉ ahmed.taha@ftmc.lt</a>
-          <a class="chip primary" href="Ahmed_Taha_CV.pdf" target="_blank" rel="noopener">↓ Download CV (PDF)</a>
-          <a class="chip" href="https://scholar.google.com/citations?user=A6MyxrwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-          <a class="chip" href="https://orcid.org/0000-0002-2239-291X" target="_blank" rel="noopener">ORCID</a>
-          <a class="chip" href="https://www.researchgate.net/profile/Ahmed-Taha-7" target="_blank" rel="noopener">ResearchGate</a>
-          <a class="chip" href="https://www.linkedin.com/in/ahmed-taha-ba4583117/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="chip" href="https://www.webofscience.com/wos/author/record/1093453" target="_blank" rel="noopener">Web of Science</a>
-          <a class="chip" href="https://www.scopus.com/authid/detail.uri?authorId=57203782032" target="_blank" rel="noopener">Scopus</a>
+        <p class="role">Senior Researcher · Food Materials &amp; Non-Thermal Processing</p>
+        <p class="tagline">I use nanosecond electric pulses and power ultrasound to reshape food proteins—turning them into functional emulsions, gels, and biodegradable films.</p>
+        <p class="org">Department of Functional Materials and Electronics, Center for Physical Sciences and Technology (FTMC)</p>
+
+        <div class="actions">
+          <a class="btn primary" href="Ahmed_Taha_CV.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            Download CV (PDF)
+          </a>
+          <a class="btn" href="mailto:ahmed.taha@ftmc.lt">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            ahmed.taha@ftmc.lt
+          </a>
+          <button class="btn subtle copy-email" type="button" data-email="ahmed.taha@ftmc.lt" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy email</span>
+          </button>
+        </div>
+
+        <div class="profiles" aria-label="Academic profiles">
+          <a class="chip" href="https://scholar.google.com/citations?user=A6MyxrwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a class="chip" href="https://orcid.org/0000-0002-2239-291X" target="_blank" rel="noopener">ORCID ↗</a>
+          <a class="chip" href="https://www.webofscience.com/wos/author/record/1093453" target="_blank" rel="noopener">Web of Science ↗</a>
+          <a class="chip" href="https://www.scopus.com/authid/detail.uri?authorId=57203782032" target="_blank" rel="noopener">Scopus ↗</a>
+          <a class="chip" href="https://www.researchgate.net/profile/Ahmed-Taha-7" target="_blank" rel="noopener">ResearchGate ↗</a>
+          <a class="chip" href="https://www.linkedin.com/in/ahmed-taha-ba4583117/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="chip" href="https://github.com/A-M-Taha" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
     </div>
-    <div class="stats" aria-label="Research metrics">
-      <div class="stat"><b>26</b><small>peer-reviewed articles</small></div>
-      <div class="stat"><b>2,400+</b><small>citations</small></div>
-      <div class="stat"><b>22</b><small>h-index</small></div>
-      <div class="stat"><b>2</b><small>Highly Cited Papers</small></div>
-      <div class="stat"><b>2</b><small>editorial boards</small></div>
+
+    <div class="stats-shell">
+      <div class="stats" aria-label="Research impact metrics">
+        <div class="stat"><b>29</b><small>Peer-reviewed articles</small></div>
+        <div class="stat"><b>2,793</b><small>Citations</small></div>
+        <div class="stat"><b>23</b><small>h-index</small></div>
+        <div class="stat"><b>26</b><small>i10-index</small></div>
+        <div class="stat"><b>2</b><small>WoS Highly Cited</small></div>
+        <div class="stat"><b>2</b><small>Editorial boards</small></div>
+      </div>
+      <div class="stats-note">
+        <span>9 first-author articles · 2 manuscripts under review · 2 book chapters</span>
+        <span>Metrics via <a href="https://scholar.google.com/citations?user=A6MyxrwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> (2,649 citations since 2021 · Dec 2026) &amp; Web of Science</span>
+      </div>
     </div>
   </div>
 </header>
 
+<main id="main">
 <section id="about">
   <div class="wrap">
-    <h2>About</h2>
-    <p class="lead">I am a food chemist studying how processing changes the chemistry and structure of food proteins, and how those changes govern functionality, sustainability and health value.</p>
-    <p class="lead">My work combines non-thermal processing (nanosecond pulsed electric field, power ultrasound and cryogenic processing) with spectroscopic, thermal, colloidal and rheological analysis. I use it to explain protein unfolding, Maillard glycation, protein–polyphenol binding, and the stability of emulsions, gels, films and bioactive delivery systems made from plant and dairy proteins. I increasingly pair experiments with molecular dynamics simulation and docking.</p>
-    <p class="lead">I trained and published in China, Europe and the USA, including a USDA-funded postdoctoral appointment in the Department of Food Science at The Pennsylvania State University.</p>
+    <div class="sec-head">
+      <h2>About</h2>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p class="lead">I am a food chemist (PhD, Chemistry) studying how physical processing changes the molecular structure of dairy and plant proteins, and how those changes govern functionality, sustainability, and health value.</p>
+        <p class="lead">My work combines non-thermal processing—nanosecond pulsed electric fields (nsPEF), power ultrasound, and cryogenic processing—with spectroscopic, thermal, colloidal, and rheological characterization. I use this toolkit to explain protein unfolding, Maillard glycation, protein–polyphenol binding, and the structure of emulsions, gels, biodegradable packaging films, and bioactive delivery systems.</p>
+        <p class="lead">Increasingly, I pair benchtop experiments with molecular dynamics simulations (GROMACS under applied electric fields), molecular docking, and agentic AI literature-extraction workflows. I have trained, taught, and published across Egypt, China, Europe, and the USA, including a USDA-funded postdoctoral appointment in the Department of Food Science at The Pennsylvania State University.</p>
+      </div>
+      <aside class="profile-box" aria-label="Profile overview">
+        <h3>At a glance</h3>
+        <ul class="kv">
+          <li><span class="k">Focus areas</span><span class="v">Food Materials · Biomaterials · Rheology · Edible Films · Bioplastics</span></li>
+          <li><span class="k">Experimental + Computational</span><span class="v">nsPEF &amp; ultrasound processing paired with CD/FTIR/DSC/XRD, GROMACS MD, and AutoDock Vina</span></li>
+          <li><span class="k">International career</span><span class="v">FTMC Vilnius (Senior Researcher) · Penn State (Postdoc) · Alexandria Univ. (Lecturer) · HZAU Wuhan (MSc)</span></li>
+          <li><span class="k">Languages</span><span class="v">Arabic (native) · English (fluent)</span></li>
+        </ul>
+      </aside>
+    </div>
   </div>
 </section>
 
 <section id="research" class="alt">
   <div class="wrap">
-    <h2>Research</h2>
-    <div class="cards">
-      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><h3>Processing-induced change in proteins</h3><p>How pulsed electric fields and power ultrasound alter the structure of casein, serum albumin, β-lactoglobulin and plant proteins.</p></div>
-      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="18" cy="7" r="3"/><circle cx="12" cy="18" r="3"/><path d="M9 7h6M7.6 9.6l3 5.8M16.4 9.6l-3 5.8"/></svg></span><h3>Protein–bioactive interactions</h3><p>Binding of polyphenols such as EGCG and flavonoids to food proteins, measured by spectroscopy and modelled by docking and MD.</p></div>
-      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s-6 6.5-6 11a6 6 0 0 0 12 0c0-4.5-6-11-6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><h3>Emulsions, gels and oleogels</h3><p>Protein-stabilized colloids for structure, stability and delivery of bioactives such as β-carotene.</p></div>
-      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span><h3>Biodegradable films and coatings</h3><p>Casein and protein-based films with tunable mechanics, and edible coatings that extend shelf-life.</p></div>
-      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20c0-9 7-16 16-16 0 9-7 16-16 16z"/><path d="M4 20 13 11"/></svg></span><h3>Sustainable proteins</h3><p>Plant protein extraction and structuring, and side-stream valorization into clean-label ingredients, including cocoa processing by-products with industry.</p></div>
-      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v8"/></svg></span><h3>Bio-based phase change materials</h3><p>Nano-emulsions of bio-derived phase change materials for controlled heat storage.</p></div>
-      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 3l1.8 4.7 4.7 1.8-4.7 1.8L11 16l-1.8-4.7L4.5 9.5l4.7-1.8z"/><path d="M18.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><h3>AI-assisted literature mining</h3><p>Agentic LLM workflows that extract processing conditions and their effects on proteins and enzymes from published studies.</p></div>
+    <div class="sec-head">
+      <div>
+        <h2>Research</h2>
+        <p class="sec-sub">Seven interconnected lines bridging non-thermal physical processing, protein physical chemistry, biomaterials, and computational modelling.</p>
+      </div>
+    </div>
+
+    <div class="research-grid">
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><h3>Processing-induced change in proteins</h3><p>How nanosecond pulsed electric fields and power ultrasound alter the conformation and assembly of casein, serum albumin, β-lactoglobulin, and plant proteins.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="18" cy="7" r="3"/><circle cx="12" cy="18" r="3"/><path d="M9 7h6M7.6 9.6l3 5.8M16.4 9.6l-3 5.8"/></svg></span><h3>Protein–bioactive interactions</h3><p>Binding of polyphenols such as EGCG and flavonoids to food proteins, quantified by fluorescence spectroscopy and modelled via docking and MD.</p></div>
+      <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span><h3>Biodegradable films &amp; coatings</h3><p>Casein and protein-based biodegradable films with tunable mechanical and barrier properties, plus edible coatings that extend shelf-life.</p></div>
+      <div class="card row2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s-6 6.5-6 11a6 6 0 0 0 12 0c0-4.5-6-11-6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><h3>Emulsions, gels &amp; oleogels</h3><p>Protein-stabilized colloids for texture, stability, and delivery of hydrophobic bioactives such as β-carotene.</p></div>
+      <div class="card row2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20c0-9 7-16 16-16 0 9-7 16-16 16z"/><path d="M4 20 13 11"/></svg></span><h3>Sustainable proteins</h3><p>Plant protein extraction and structuring, and valorization of industrial side-streams including cocoa by-products.</p></div>
+      <div class="card row2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v8"/></svg></span><h3>Bio-based PCM nano-emulsions</h3><p>Bio-derived phase change material nano-emulsions engineered for thermal energy storage and supercooling control.</p></div>
+      <div class="card row2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 3l1.8 4.7 4.7 1.8-4.7 1.8L11 16l-1.8-4.7L4.5 9.5l4.7-1.8z"/><path d="M18.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><h3>AI literature mining</h3><p>Agentic LLM workflows that systematically extract processing conditions and protein/enzyme outcomes from published studies.</p></div>
     </div>
 
     <figure class="gallery">
-      <div class="shots">
-        <a href="images/casein-film-1.jpg" target="_blank" rel="noopener"><img src="images/casein-film-1.jpg" width="367" height="436" loading="lazy" alt="A clear, flexible casein-based film sheet on a black background"></a>
-        <a href="images/casein-film-2.jpg" target="_blank" rel="noopener"><img src="images/casein-film-2.jpg" width="366" height="436" loading="lazy" alt="A small transparent casein-based edible package holding coffee beans"></a>
-        <a href="images/casein-film-3.jpg" target="_blank" rel="noopener"><img src="images/casein-film-3.jpg" width="366" height="436" loading="lazy" alt="An empty sealed casein-based edible package"></a>
+      <div class="gallery-head">
+        <b>Early edible-film prototypes</b>
+        <span>Click any image to inspect full size</span>
       </div>
-      <figcaption><b>Early prototypes:</b> casein-based edible films and small packages made in the Bioelectrics Laboratory, FTMC. Barrier and mechanical properties are still being developed.</figcaption>
+      <div class="shots">
+        <button class="shot-btn" type="button" data-lb="0" data-src="images/casein-film-1.jpg" data-cap="Clear, flexible casein-based film sheet cast at the Bioelectrics Laboratory, FTMC.">
+          <img src="images/casein-film-1.jpg" width="367" height="436" alt="A clear, flexible casein-based film sheet on a black background">
+          <span class="shot-cap">Flexible film sheet</span>
+        </button>
+        <button class="shot-btn" type="button" data-lb="1" data-src="images/casein-film-2.jpg" data-cap="Transparent casein-based edible pouch heat-sealed around roasted coffee beans.">
+          <img src="images/casein-film-2.jpg" width="366" height="436" alt="A small transparent casein-based edible package holding coffee beans">
+          <span class="shot-cap">Pouch with coffee beans</span>
+        </button>
+        <button class="shot-btn" type="button" data-lb="2" data-src="images/casein-film-3.jpg" data-cap="Empty heat-sealed casein-based edible package prototype under barrier testing.">
+          <img src="images/casein-film-3.jpg" width="366" height="436" alt="An empty sealed casein-based edible package">
+          <span class="shot-cap">Heat-sealed package</span>
+        </button>
+      </div>
+      <figcaption>Casein-based edible films and small packages developed in the Bioelectrics Laboratory, FTMC. Barrier and mechanical properties are under active optimization.</figcaption>
     </figure>
 
-    <h3 class="sub">Methods</h3>
-    <div class="two">
-      <ul class="plain">
-        <li><b>Spectroscopy:</b> circular dichroism, UV-vis, fluorescence quenching and binding, FTIR</li>
-        <li><b>Thermal and structural:</b> DSC, XRD, polarized light microscopy</li>
-        <li><b>Colloidal and interfacial:</b> DLS, ζ-potential, interfacial tension, emulsion stability</li>
-        <li><b>Ingredient and material fabrication:</b> Maillard glycation, emulsions, emulsion gels and oleogels, encapsulation, amorphous solid dispersions, film casting, edible coatings</li>
-      </ul>
-      <ul class="plain">
-        <li><b>Mechanical:</b> rheology, texture analysis, gel and film mechanics, barrier properties, in-vitro digestion</li>
-        <li><b>Microscopy:</b> optical, fluorescence and confocal</li>
-        <li><b>Processing:</b> PEF and nanosecond PEF (solid-state Marx generators), high-intensity ultrasound, cryogenic processing, high-pressure and rotor-stator homogenization</li>
-        <li><b>Computational:</b> molecular dynamics (GROMACS, CHARMM36, applied electric fields), docking (AutoDock Vina), fpocket, VMD, ChimeraX</li>
-        <li><b>Data and AI:</b> Python, R, statistical analysis, LLM-based workflows for literature data extraction</li>
-      </ul>
+    <h3 class="sub">Methods &amp; instrumentation</h3>
+    <div class="methods-grid">
+      <div class="method-group">
+        <h4>Physical processing</h4>
+        <div class="tags">
+          <span class="tag">PEF &amp; nanosecond PEF (Marx generators)</span>
+          <span class="tag">High-intensity ultrasound</span>
+          <span class="tag">Cryogenic processing</span>
+          <span class="tag">High-pressure homogenization</span>
+          <span class="tag">Rotor-stator homogenization</span>
+        </div>
+      </div>
+      <div class="method-group">
+        <h4>Spectroscopy, thermal &amp; microscopy</h4>
+        <div class="tags">
+          <span class="tag">Circular dichroism (CD)</span>
+          <span class="tag">FTIR</span>
+          <span class="tag">UV-vis &amp; fluorescence quenching</span>
+          <span class="tag">DSC</span>
+          <span class="tag">XRD</span>
+          <span class="tag">Polarized light microscopy</span>
+          <span class="tag">Fluorescence &amp; confocal microscopy</span>
+        </div>
+      </div>
+      <div class="method-group">
+        <h4>Colloids, rheology &amp; fabrication</h4>
+        <div class="tags">
+          <span class="tag">DLS &amp; ζ-potential</span>
+          <span class="tag">Interfacial tension</span>
+          <span class="tag">Rheometry (TA DHR-3)</span>
+          <span class="tag">Texture &amp; film mechanics</span>
+          <span class="tag">Barrier properties</span>
+          <span class="tag">In-vitro digestion</span>
+          <span class="tag">Maillard glycation</span>
+          <span class="tag">Emulsion gels &amp; oleogels</span>
+          <span class="tag">Amorphous solid dispersions</span>
+          <span class="tag">Film casting &amp; edible coatings</span>
+        </div>
+      </div>
+      <div class="method-group">
+        <h4>Molecular simulation &amp; AI</h4>
+        <div class="tags">
+          <span class="tag">GROMACS MD (CHARMM36, applied E-fields)</span>
+          <span class="tag">AutoDock Vina</span>
+          <span class="tag">fpocket</span>
+          <span class="tag">AlphaFold models</span>
+          <span class="tag">VMD &amp; ChimeraX</span>
+          <span class="tag">Headless PyMOL</span>
+          <span class="tag">Python (NumPy, SciPy, Matplotlib)</span>
+          <span class="tag">R</span>
+          <span class="tag">Agentic LLM extraction workflows</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="projects">
   <div class="wrap">
-    <h2>Current projects</h2>
-    <p class="lead" style="margin:-6px 0 22px">Work under way in the Bioelectrics Laboratory at FTMC.</p>
-    <div class="cards">
-      <div class="card"><h3>nsPEF and <span style="white-space:nowrap">β-lactoglobulin</span></h3><p>How nanosecond pulsed electric fields change β-lactoglobulin structure, function and polyphenol binding.</p><p class="how muted">Experiments and molecular dynamics</p><span class="status">In progress</span></div>
-      <div class="card feature"><div class="thumb"><img src="images/bsa-md-snapshot.png" width="234" height="165" loading="lazy" alt="Ribbon model of bovine serum albumin from a molecular dynamics simulation, with helices in purple"></div><div class="body"><h3>Serum albumin under a single 90 ns pulse</h3><p>Structural change in BSA at 8–20 kV/cm and its effect on EGCG binding.</p><p class="how muted">GROMACS MD and AutoDock Vina, compared with DLS, ζ-potential, CD and fluorescence</p><span class="status writing">Manuscript in preparation</span></div></div>
-      <div class="card"><h3>Decanoic acid in casein micelles</h3><p>Where and how a fatty acid integrates into casein structures.</p><p class="how muted">DSC and XRD with pocket analysis and docking on AlphaFold casein models</p><span class="status writing">Manuscript in preparation</span></div>
-      <div class="card"><h3>Agentic AI for PEF literature data</h3><p>A multi-agent LLM workflow that extracts PEF effects on enzymes and proteins from published studies.</p><span class="status writing">Article in preparation</span></div>
-      <div class="card"><h3>Bio-based phase change material nano-emulsions</h3><p>Emulsifier design, colloidal stability and supercooling suppression for heat storage.</p><span class="status">In progress</span></div>
-      <div class="card"><h3>Cocoa by-product valorization</h3><p>Turning cocoa processing side-streams into food ingredients, with a Lithuanian cocoa company.</p><span class="status">In progress</span></div>
+    <div class="sec-head">
+      <div>
+        <h2>Current projects</h2>
+        <p class="sec-sub">Active experimental and computational work at the Bioelectrics Laboratory, FTMC.</p>
+      </div>
     </div>
+
+    <div class="cards">
+      <div class="card feature">
+        <div class="thumb"><img src="images/bsa-md-snapshot.png" width="234" height="165" alt="Ribbon model of bovine serum albumin from a molecular dynamics simulation, with helices in purple"></div>
+        <div class="body">
+          <h3>Serum albumin under a single 90 ns pulse</h3>
+          <p>Structural transitions in BSA at 8–20 kV/cm and how pulse-induced unfolding alters EGCG binding affinity.</p>
+          <p class="how">GROMACS MD (CHARMM36) and AutoDock Vina, benchmarked against DLS, ζ-potential, CD, and fluorescence data.</p>
+          <div class="status"><span class="pill writing">Manuscript in preparation</span></div>
+        </div>
+      </div>
+      <div class="card companion">
+        <h3>nsPEF and <span style="white-space:nowrap">β-lactoglobulin</span></h3>
+        <p>How nanosecond pulsed electric fields modulate β-lactoglobulin conformation, techno-functionality, and polyphenol binding.</p>
+        <p class="how">Spectroscopy experiments paired with molecular dynamics simulations.</p>
+        <div class="status"><span class="pill">In progress</span></div>
+      </div>
+      <div class="card">
+        <h3>Decanoic acid in casein micelles</h3>
+        <p>Mapping where and how a medium-chain fatty acid integrates into casein supramolecular structures.</p>
+        <p class="how">DSC and XRD paired with pocket analysis (fpocket) and docking on AlphaFold casein models.</p>
+        <div class="status"><span class="pill writing">Manuscript in preparation</span></div>
+      </div>
+      <div class="card">
+        <h3>Agentic AI for PEF literature data</h3>
+        <p>A multi-agent LLM workflow that extracts structured PEF treatment parameters and protein/enzyme outcomes from published studies.</p>
+        <p class="how">Automated extraction, verification, and synthesis pipeline.</p>
+        <div class="status"><span class="pill writing">Article in preparation</span></div>
+      </div>
+      <div class="card">
+        <h3>Bio-based PCM nano-emulsions</h3>
+        <p>Emulsifier design, colloidal stability, and supercooling suppression in bio-derived phase change material nano-emulsions for heat storage.</p>
+        <div class="status"><span class="pill">In progress</span></div>
+      </div>
+      <div class="card">
+        <h3>Cocoa by-product valorization</h3>
+        <p>Converting cocoa processing side-streams into functional food ingredients in collaboration with a Lithuanian cocoa industry partner.</p>
+        <div class="status"><span class="pill">In progress</span></div>
+      </div>
+    </div>
+
+    <h3 class="sub">Grants &amp; consortia</h3>
+    <div class="grants">
+      <div class="grant">
+        <div class="grant-top"><span class="pill">Coordinator · Pre-proposal</span><span class="grant-yr">2026–2027</span></div>
+        <h4>PULSIFood</h4>
+        <p class="funder">FutureFoodS Partnership, Call 3 (Innovative Processing)</p>
+        <p>International consortium on PEF-assisted assembly of proteins recovered from food side-streams with polyphenols and fatty acids into clean-label emulsifiers and edible films.</p>
+      </div>
+      <div class="grant">
+        <div class="grant-top"><span class="pill">Co-PI · Pre-proposal</span><span class="grant-yr">2026</span></div>
+        <h4>BLUEDRILL</h4>
+        <p class="funder">Sustainable Blue Economy Partnership (SBEP)</p>
+        <p>Biodegradable drilling fluids from marine side-streams; FTMC-coordinated consortium with SINTEF, Tekniker, Geomaster, TalTech, and Klaipėda University.</p>
+      </div>
+      <div class="grant">
+        <div class="grant-top"><span class="pill neutral">Postdoctoral Scholar · Funded</span><span class="grant-yr">2025–2026</span></div>
+        <h4>USDA Oleoproteins Project</h4>
+        <p class="funder">USDA · Department of Food Science, Penn State</p>
+        <p>Independent research on protein–lipid assemblies, amorphous solid dispersions, and casein-based biodegradable packaging films and gels.</p>
+      </div>
+      <div class="grant">
+        <div class="grant-top"><span class="pill neutral">Co-author / Co-developer · Submitted</span><span class="grant-yr">2024–2025</span></div>
+        <h4>Dairy Packaging &amp; Emulsifier-Free Ingredients</h4>
+        <p class="funder">Pennsylvania Dept. of Agriculture &amp; Dairy Management Inc.</p>
+        <p>Co-developed <i>Edible Bioplastics: Packaging Dairy with Dairy</i> and <i>Emulsifier-Free Dairy: Amorphous Solid Dispersion Strategies</i>.</p>
+      </div>
+    </div>
+
     <div class="callout">
-      <p><b>Seeking partners: PULSIFood</b> (FutureFoodS Partnership, Call 3, innovative processing)</p>
-      <p>I am coordinating a consortium on PEF-assisted assembly of proteins recovered from food side-streams with polyphenols and fatty acids into clean-label emulsifiers and edible films. Groups and companies interested in joining are welcome to <a href="mailto:ahmed.taha@ftmc.lt?subject=PULSIFood%20partnership">get in touch</a>.</p>
+      <p><b>Seeking consortium partners — PULSIFood (FutureFoodS Call 3)</b></p>
+      <p>Research groups and food/packaging companies interested in joining our European consortium on PEF-assisted upcycling of food side-stream proteins into clean-label emulsifiers and edible films are welcome to <a href="mailto:ahmed.taha@ftmc.lt?subject=PULSIFood%20consortium%20partnership">get in touch</a>.</p>
     </div>
 
     <h3 class="sub">Featured visualization</h3>
@@ -399,7 +961,7 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
         </video>
       </div>
       <div class="body">
-        <span class="status">Open-source · 25 s · PDB 3PTB</span>
+        <span class="pill">Open-source · 25 s · PDB 3PTB</span>
         <h3 id="docking-title">Molecular Docking Explained</h3>
         <p>A silent 1080p walkthrough built strictly from real structural data: bovine β-trypsin with benzamidine (+1 cation at pH 7.4). Every pose, affinity, RMSD, and polar contact shown on screen comes directly from <b>AutoDock Vina 1.2.7</b> and is rendered headlessly with ray-traced <b>PyMOL</b>.</p>
         <div class="metrics" aria-label="Key docking results">
@@ -408,10 +970,10 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
           <div class="metric"><b>9 poses</b><small>22 Å box · exh. 16</small></div>
         </div>
         <p class="contacts"><b>Top-pose polar contacts:</b> Ser190 (2.89 Å), Gly219 (2.93 Å), Asp189 (3.00 / 3.03 Å). Pipeline: BioPython, RDKit, Meeko, OpenBabel, Vina, PyMOL, Matplotlib, MoviePy.</p>
-        <div class="chips">
-          <a class="chip primary" href="https://github.com/A-M-Taha/Molecular-docking-explained" target="_blank" rel="noopener">View on GitHub ↗</a>
-          <a class="chip" href="https://github.com/A-M-Taha/Molecular-docking-explained/blob/main/results.json" target="_blank" rel="noopener">results.json ↗</a>
-          <a class="chip" href="https://www.rcsb.org/structure/3PTB" target="_blank" rel="noopener">PDB 3PTB ↗</a>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/A-M-Taha/Molecular-docking-explained" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <a class="btn" href="https://github.com/A-M-Taha/Molecular-docking-explained/blob/main/results.json" target="_blank" rel="noopener">results.json ↗</a>
+          <a class="btn" href="https://www.rcsb.org/structure/3PTB" target="_blank" rel="noopener">PDB 3PTB ↗</a>
         </div>
       </div>
     </article>
@@ -420,58 +982,70 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
 
 <section id="experience" class="alt">
   <div class="wrap">
-    <h2>Experience</h2>
+    <div class="sec-head">
+      <div>
+        <h2>Experience &amp; education</h2>
+        <p class="sec-sub">Academic appointments and doctoral training across Lithuania, the United States, Egypt, and China.</p>
+      </div>
+    </div>
+
     <ul class="timeline">
       <li><div class="when">Jul 2026 – present</div><div>
-        <h3>Senior Researcher</h3>
-        <p class="where">Bioelectrics Laboratory, Dept. of Functional Materials and Electronics, FTMC, Vilnius, Lithuania</p>
+        <h3>Senior Researcher</h3><span class="loc">Vilnius, Lithuania</span>
+        <p class="where">Bioelectrics Laboratory, Dept. of Functional Materials and Electronics, FTMC</p>
         <ul>
-          <li>Lead research on nanosecond PEF effects on whey and serum proteins and their polyphenol binding, combining experiments with molecular dynamics and docking</li>
-          <li>Bio-derived phase change material nano-emulsions for heat storage: emulsifier design, colloidal stability, supercooling suppression</li>
-          <li>Valorization of cocoa processing by-products with a Lithuanian cocoa company</li>
-          <li>National and European grant proposals</li>
+          <li>Lead experimental and computational research on nanosecond PEF effects on whey and serum proteins and polyphenol binding (GROMACS MD + docking)</li>
+          <li>Develop bio-derived phase change material nano-emulsions for thermal energy storage: emulsifier design, colloidal stability, and supercooling suppression</li>
+          <li>Valorize cocoa processing by-products with a Lithuanian cocoa industry partner; lead national and European grant proposals</li>
         </ul>
       </div></li>
       <li><div class="when">Apr 2025 – Jun 2026</div><div>
-        <h3>Postdoctoral Scholar</h3>
-        <p class="where">Department of Food Science, The Pennsylvania State University, USA · with Prof. Federico M. Harte</p>
+        <h3>Postdoctoral Scholar</h3><span class="loc">University Park, PA, USA</span>
+        <p class="where">Department of Food Science, The Pennsylvania State University · with Prof. Federico M. Harte</p>
         <ul>
-          <li>USDA-funded Oleoproteins project: protein–lipid assemblies, amorphous solid dispersions and casein-based biodegradable films</li>
-          <li>Co-developed proposals to Dairy Management Inc. and the Pennsylvania Department of Agriculture</li>
+          <li>Independent research on the USDA-funded <i>Oleoproteins</i> project: protein–lipid assemblies, amorphous solid dispersions, and casein biodegradable films and gels</li>
+          <li>Co-developed grant proposals to Dairy Management Inc. and the Pennsylvania Department of Agriculture; mentored undergraduate researchers</li>
         </ul>
       </div></li>
       <li><div class="when">2023 – 2024</div><div>
-        <h3>Lecturer</h3>
-        <p class="where">Department of Food Sciences, Faculty of Agriculture (Saba Basha), Alexandria University, Egypt</p>
+        <h3>Lecturer</h3><span class="loc">Alexandria, Egypt</span>
+        <p class="where">Department of Food Sciences, Faculty of Agriculture (Saba Basha), Alexandria University</p>
+        <ul>
+          <li>Taught undergraduate Food and Dairy Sciences and Biochemistry lectures and laboratories; supervised final-year research projects</li>
+        </ul>
       </div></li>
       <li><div class="when">2021 – 2023</div><div>
-        <h3>Research Engineer</h3>
-        <p class="where">FTMC, Vilnius, Lithuania</p>
+        <h3>Research Engineer</h3><span class="loc">Vilnius, Lithuania</span>
+        <p class="where">Center for Physical Sciences and Technology (FTMC)</p>
         <ul>
-          <li>nsPEF experiments on protein modification, glycation and polyphenol binding with physicists and electrical engineers</li>
+          <li>Designed and executed nsPEF studies on protein modification, Maillard glycation, and polyphenol binding alongside physicists and electrical engineers on solid-state Marx generator systems</li>
         </ul>
       </div></li>
       <li><div class="when">2015 – 2016</div><div>
-        <h3>Teaching Assistant</h3>
-        <p class="where">Department of Food Sciences, Alexandria University, Egypt</p>
+        <h3>Teaching Assistant</h3><span class="loc">Alexandria, Egypt</span>
+        <p class="where">Department of Food Sciences, Alexandria University</p>
       </div></li>
     </ul>
 
     <h3 class="sub">Education</h3>
     <ul class="timeline">
       <li><div class="when">2020 – 2023</div><div>
-        <h3>PhD, Chemistry</h3>
-        <p class="where">FTMC and Vilnius University, Lithuania · Lithuanian Government PhD Scholarship</p>
-        <p class="muted" style="margin:0">Thesis: <i>Effects of Pulsed Electric Field on the Structural and Techno-Functional Properties of Proteins</i></p>
+        <h3>PhD, Chemistry</h3><span class="loc">Vilnius, Lithuania</span>
+        <p class="where">FTMC and Vilnius University · Lithuanian Government PhD Scholarship</p>
+        <p class="muted" style="margin:0;font-size:14.5px">Dissertation: <i>Effects of Pulsed Electric Field on the Structural and Techno-Functional Properties of Proteins</i> <a class="doi" style="margin-left:6px" href="https://doi.org/10.15388/vu.thesis.558" target="_blank" rel="noopener">DOI ↗</a></p>
       </div></li>
       <li><div class="when">2016 – 2019</div><div>
-        <h3>MSc (Engineering), Food Biotechnology</h3>
-        <p class="where">Huazhong Agricultural University, Wuhan, China · China Scholarship Council Scholarship</p>
-        <p class="muted" style="margin:0">Thesis: <i>Effects of Ultrasound Emulsification on the Physicochemical Properties of Soy Protein Isolate-Stabilized Emulsions</i></p>
+        <h3>MSc (Engineering), Food Biotechnology</h3><span class="loc">Wuhan, China</span>
+        <p class="where">Huazhong Agricultural University · China Scholarship Council (CSC) Scholarship · Supervisor: Prof. Hao Hu</p>
+        <p class="muted" style="margin:0;font-size:14.5px">Thesis: <i>Effects of Ultrasound Emulsification on the Physicochemical Properties of Soy Protein Isolate-Stabilized Emulsions</i></p>
+      </div></li>
+      <li><div class="when">2015 – 2016</div><div>
+        <h3>Graduate Coursework, Dairy Technology</h3><span class="loc">Alexandria, Egypt</span>
+        <p class="where">Faculty of Agriculture (Saba Basha), Alexandria University</p>
       </div></li>
       <li><div class="when">2013</div><div>
-        <h3>BSc, Agricultural Sciences</h3>
-        <p class="where">Faculty of Agriculture (Saba Basha), Alexandria University, Egypt</p>
+        <h3>BSc, Agricultural Sciences</h3><span class="loc">Alexandria, Egypt</span>
+        <p class="where">Faculty of Agriculture (Saba Basha), Alexandria University</p>
       </div></li>
     </ul>
   </div>
@@ -479,72 +1053,115 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
 
 <section id="publications">
   <div class="wrap">
-    <h2>Publications</h2>
-    <p class="muted" style="margin-top:-8px">Full and current list on <a href="https://scholar.google.com/citations?user=A6MyxrwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>. <span class="badge" style="margin-left:0">Highly Cited</span> = Web of Science Highly Cited Paper.</p>
+    <div class="sec-head">
+      <div>
+        <h2>Publications</h2>
+        <p class="sec-sub">Peer-reviewed articles, manuscripts under review, book chapters, and conference presentations. <span class="badge" style="margin-left:0">Highly Cited</span> = Web of Science Highly Cited Paper.</p>
+      </div>
+    </div>
+
+    <div class="impact-banner" aria-label="Google Scholar citation metrics">
+      <div class="impact-items">
+        <div class="impact-item"><b>2,793</b><span>Citations (2,649 since 2021)</span></div>
+        <div class="impact-item"><b>23</b><span>h-index</span></div>
+        <div class="impact-item"><b>26</b><span>i10-index</span></div>
+        <div class="impact-item"><b>29</b><span>Journal articles (9 first-author)</span></div>
+      </div>
+      <a class="btn" href="https://scholar.google.com/citations?user=A6MyxrwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile ↗</a>
+    </div>
 
     <h3 class="sub" style="margin-top:8px">Selected papers</h3>
     <ul class="selected">
-      <li><span class="meta">Food Hydrocolloids · 2025 · first author</span><span class="ptitle">BSA/EGCG binding affinity modified by nanosecond pulsed electric field</span><p class="why">How a nanosecond electric pulse changes the way serum albumin binds EGCG, the main green-tea polyphenol.</p><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.111184" target="_blank" rel="noopener">Read the paper ↗</a></li>
-      <li><span class="meta">Food Hydrocolloids · 2026 · first author</span><span class="ptitle">Tailoring the structure and mechanical properties of casein biodegradable films with decanoic acid</span><p class="why">Using decanoic acid, a natural fatty acid, to tune the structure and strength of biodegradable milk-protein films.</p><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.112326" target="_blank" rel="noopener">Read the paper ↗</a></li>
-      <li><span class="meta">Foods · 2022 · review <span class="badge" style="margin-left:0">Highly Cited</span></span><span class="ptitle">Pulsed electric field: Fundamentals and effects on the structural and techno-functional properties of dairy and plant proteins</span><p class="why">A review of how pulsed electric fields change the structure and functional properties of dairy and plant proteins.</p><a class="doi" href="https://doi.org/10.3390/foods11111556" target="_blank" rel="noopener">Read the paper ↗</a></li>
-      <li><span class="meta">Trends in Food Science &amp; Technology · 2020 · review <span class="badge" style="margin-left:0">Highly Cited</span></span><span class="ptitle">Ultrasonic emulsification: An overview on the preparation of different emulsifiers-stabilized emulsions</span><p class="why">A review of how ultrasound is used to make stable food emulsions with different emulsifiers.</p><a class="doi" href="https://doi.org/10.1016/j.tifs.2020.09.024" target="_blank" rel="noopener">Read the paper ↗</a></li>
+      <li>
+        <div class="meta"><span>Food Hydrocolloids · 2026</span><span class="badge first" style="margin-left:0">First author</span></div>
+        <span class="ptitle">Tailoring the structure and mechanical properties of casein biodegradable films with decanoic acid</span>
+        <p class="why">Demonstrates how decanoic acid, a natural medium-chain fatty acid, tunes the supramolecular structure and mechanical performance of biodegradable milk-protein films.</p>
+        <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.112326" target="_blank" rel="noopener">Read the paper ↗</a>
+      </li>
+      <li>
+        <div class="meta"><span>Food Hydrocolloids · 2025</span><span class="badge first" style="margin-left:0">First author</span></div>
+        <span class="ptitle">BSA/EGCG binding affinity modified by nanosecond pulsed electric field</span>
+        <p class="why">Shows how nanosecond pulsed electric fields reshape bovine serum albumin conformation and modulate its binding affinity toward the green-tea polyphenol EGCG.</p>
+        <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.111184" target="_blank" rel="noopener">Read the paper ↗</a>
+      </li>
+      <li>
+        <div class="meta"><span>Foods · 2022 · Review</span><span class="badge" style="margin-left:0">Highly Cited</span></div>
+        <span class="ptitle">Pulsed electric field: Fundamentals and effects on the structural and techno-functional properties of dairy and plant proteins</span>
+        <p class="why">Widely cited reference review synthesizing PEF mechanisms and structural–functional transformations in dairy and plant proteins.</p>
+        <a class="doi" href="https://doi.org/10.3390/foods11111556" target="_blank" rel="noopener">Read the paper ↗</a>
+      </li>
+      <li>
+        <div class="meta"><span>Trends in Food Science &amp; Technology · 2020 · Review</span><span class="badge" style="margin-left:0">Highly Cited</span></div>
+        <span class="ptitle">Ultrasonic emulsification: An overview on the preparation of different emulsifiers-stabilized emulsions</span>
+        <p class="why">Highly cited overview (540+ citations) of power ultrasound emulsification across protein, polysaccharide, and surfactant-stabilized food systems.</p>
+        <a class="doi" href="https://doi.org/10.1016/j.tifs.2020.09.024" target="_blank" rel="noopener">Read the paper ↗</a>
+      </li>
     </ul>
-    <h3 class="sub">All journal articles</h3>
+
+    <h3 class="sub">All peer-reviewed journal articles <span class="count-pill" id="total-pill">29</span></h3>
     <div class="pubtools" role="group" aria-label="Filter publications">
-      <button class="filter" data-f="all" aria-pressed="true">All</button>
-      <button class="filter" data-f="pef" aria-pressed="false">Pulsed electric field</button>
-      <button class="filter" data-f="us" aria-pressed="false">Ultrasound</button>
-      <button class="filter" data-f="col" aria-pressed="false">Emulsions &amp; gels</button>
-      <button class="filter" data-f="film" aria-pressed="false">Films &amp; coatings</button>
-      <button class="filter" data-f="bind" aria-pressed="false">Protein–polyphenol binding</button>
-      <button class="filter" data-f="cryo" aria-pressed="false">Cryogenic processing</button>
-      <button class="filter" data-f="rev" aria-pressed="false">Reviews</button>
-      <input id="q" type="search" placeholder="Search titles, journals…" aria-label="Search publications">
+      <button class="filter" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="filter" type="button" data-f="first" aria-pressed="false">First author</button>
+      <button class="filter" type="button" data-f="pef" aria-pressed="false">Pulsed electric field</button>
+      <button class="filter" type="button" data-f="us" aria-pressed="false">Ultrasound</button>
+      <button class="filter" type="button" data-f="col" aria-pressed="false">Emulsions &amp; gels</button>
+      <button class="filter" type="button" data-f="film" aria-pressed="false">Films &amp; coatings</button>
+      <button class="filter" type="button" data-f="bind" aria-pressed="false">Protein–polyphenol</button>
+      <button class="filter" type="button" data-f="cryo" aria-pressed="false">Cryogenic</button>
+      <button class="filter" type="button" data-f="rev" aria-pressed="false">Reviews</button>
+      <div class="search-wrap">
+        <input id="q" type="search" placeholder="Search title, journal, author…" aria-label="Search publications">
+        <button id="q-clear" type="button" aria-label="Clear search" hidden>×</button>
+      </div>
     </div>
+    <p class="pub-status" id="pub-status" aria-live="polite">Showing 29 of 29 journal articles</p>
 
     <ul class="pubs" id="publist">
-      <li data-t="pef"><span class="yr">2026</span>da Silva, R.R., Celiesiute-Germaniene, R., Straksys, A., <span class="me">Taha, A.</span>, Doyen, A., de Carvalho, A.F., Casanova, F., Stirke, A. <span class="title">Structural and techno-functional modifications of pea protein fractions by non-thermal technologies.</span> <i>Food Research International</i>, 118944.</li>
-      <li data-t="film"><span class="yr">2026</span><span class="me">Taha, A.</span>, Sharma, D., Harte, F.M. <span class="title">Tailoring the structure and mechanical properties of casein biodegradable films with decanoic acid.</span> <i>Food Hydrocolloids</i>, 174, 112326. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.112326" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="cryo"><span class="yr">2026</span>Mourad, F.K., <span class="me">Taha, A.</span>, Sun, H., Zeng, Q., Cai, Z. <span class="title">Preservation of supramolecular structure and technofunctionality in egg yolk granules via cryogenic processing.</span> <i>International Journal of Biological Macromolecules</i>, 337(1), 149597. <a class="doi" href="https://doi.org/10.1016/j.ijbiomac.2025.149597" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="pef bind"><span class="yr">2025</span><span class="me">Taha, A.</span>, Casanova, F., Khalifa, I., Talaikis, M., Kirsnytė, M., Stirkė, A. <span class="title">BSA/EGCG binding affinity modified by nanosecond pulsed electric field.</span> <i>Food Hydrocolloids</i>, 111184. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.111184" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us col"><span class="yr">2025</span>Fatma, D., <span class="me">Taha, A.</span>, Queiroz, L.S., et al. <span class="title">Effects of ultrasound treatment on emulsifying properties of pea protein isolates obtained from four different pea flour varieties.</span> <i>Foods</i>, 14(9), 1634. <a class="doi" href="https://doi.org/10.3390/foods14091634" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us"><span class="yr">2025</span>Mohammed, M., Khoder, R.M., <span class="me">Taha, A.</span>, et al. <span class="title">Effect of ultrasonic degradation on the physicochemical property, structure characterization, and bioactivity of <i>Houttuynia cordata</i> polysaccharide.</span> <i>Ultrasonics Sonochemistry</i>, 116, 107331. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2025.107331" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="pef"><span class="yr">2024</span>Stankevič, V., Jonynaitė, K., <span class="me">Taha, A.</span>, et al. <span class="title">The advancement and utilization of Marx electric field generator for protein extraction and inducing structural alterations.</span> <i>Applied Sciences</i>, 14(9), 3886. <a class="doi" href="https://doi.org/10.3390/app14093886" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="pef"><span class="yr">2023</span><span class="me">Taha, A.</span>, Casanova, F., Talaikis, M., et al. <span class="title">Effects of pulsed electric field on the physicochemical and structural properties of micellar casein.</span> <i>Polymers</i>, 15(15), 3311. <a class="doi" href="https://doi.org/10.3390/polym15153311" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us rev"><span class="yr">2023</span><span class="me">Taha, A.</span>, Mehany, T., Pandiselvam, R., et al. <span class="title">Sonoprocessing: Mechanisms and recent applications of power ultrasound in food.</span> <i>Critical Reviews in Food Science and Nutrition</i>, 1–39. <a class="doi" href="https://doi.org/10.1080/10408398.2022.2161464" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="pef rev"><span class="yr">2022</span><span class="me">Taha, A.</span>, Casanova, F., Šimonis, P., et al. <span class="title">Pulsed electric field: Fundamentals and effects on the structural and techno-functional properties of dairy and plant proteins.</span> <i>Foods</i>, 11, 1556. <span class="badge">Highly Cited</span> <a class="doi" href="https://doi.org/10.3390/foods11111556" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="pef col"><span class="yr">2022</span><span class="me">Taha, A.</span>, Casanova, F., Šimonis, P., et al. <span class="title">Pulsed electric field-assisted glycation of bovine serum albumin/starch conjugates improved their emulsifying properties.</span> <i>Innovative Food Science &amp; Emerging Technologies</i>, 82, 103190. <a class="doi" href="https://doi.org/10.1016/j.ifset.2022.103190" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="rev"><span class="yr">2022</span>Siddiqui, S.A., Bahmid, N.A., <span class="me">Taha, A.</span>, et al. <span class="title">Recent advances in food applications of phenolic-loaded micro/nanodelivery systems.</span> <i>Critical Reviews in Food Science and Nutrition</i>, 1–21. <a class="doi" href="https://doi.org/10.1080/10408398.2022.2056870" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="rev"><span class="yr">2022</span>Siddiqui, S.A., Bahmid, N.A., <span class="me">Taha, A.</span>, et al. <span class="title">Bioactive-loaded nanodelivery systems for feed and drugs of livestock; purposes, techniques and applications.</span> <i>Advances in Colloid and Interface Science</i>, 102772. <a class="doi" href="https://doi.org/10.1016/j.cis.2022.102772" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us col"><span class="yr">2022</span>Geng, M., Wang, Z., Qin, L., <span class="me">Taha, A.</span>, et al. <span class="title">Effect of ultrasound and coagulant types on properties of β-carotene bulk emulsion gels stabilized by soy protein.</span> <i>Food Hydrocolloids</i>, 123, 107146. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2021.107146" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us"><span class="yr">2022</span>Geng, M., Liu, J., Hu, H., Qin, L., <span class="me">Taha, A.</span>, Zhang, Z. <span class="title">A comprehensive study on structures and characterizations of 7S protein treated by high intensity ultrasound at different pH and ionic strengths.</span> <i>Food Chemistry</i>, 373, 131378. <a class="doi" href="https://doi.org/10.1016/j.foodchem.2021.131378" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="col"><span class="yr">2021</span>Tian, Y., <span class="me">Taha, A.</span>, Zhang, P., et al. <span class="title">Effects of protein concentration, pH, and NaCl concentration on the physicochemical, interfacial, and emulsifying properties of β-conglycinin.</span> <i>Food Hydrocolloids</i>, 118, 106784. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2021.106784" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us col"><span class="yr">2021</span>Li, L., <span class="me">Taha, A.</span>, Geng, M., et al. <span class="title">Ultrasound-assisted gelation of β-carotene enriched oleogels based on candelilla wax-nut oils: Physical properties and in-vitro digestion analysis.</span> <i>Ultrasonics Sonochemistry</i>, 79, 105762. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2021.105762" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us col"><span class="yr">2021</span>Geng, M., Hu, T., Zhou, Q., <span class="me">Taha, A.</span>, et al. <span class="title">Effects of different nut oils on the structures and properties of gel-like emulsions induced by ultrasound using soy protein as an emulsifier.</span> <i>International Journal of Food Science &amp; Technology</i>, 56(4), 1649–1660. <a class="doi" href="https://doi.org/10.1111/ijfs.14786" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="bind"><span class="yr">2021</span>Tian, Y., Xu, G., Cao, W., Li, J., <span class="me">Taha, A.</span>, et al. <span class="title">Interaction between pH-shifted β-conglycinin and flavonoids hesperetin/hesperidin: Characterization of nanocomplexes and binding mechanism.</span> <i>LWT</i>, 140, 110698. <a class="doi" href="https://doi.org/10.1016/j.lwt.2020.110698" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us col rev"><span class="yr">2020</span><span class="me">Taha, A.</span>, Ahmed, E., Ismaiel, A., et al. <span class="title">Ultrasonic emulsification: An overview on the preparation of different emulsifiers-stabilized emulsions.</span> <i>Trends in Food Science &amp; Technology</i>, 105, 363–377. <span class="badge">Highly Cited</span> <a class="doi" href="https://doi.org/10.1016/j.tifs.2020.09.024" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="col"><span class="yr">2020</span>Tian, Y., Zhang, Z., Zhang, P., <span class="me">Taha, A.</span>, et al. <span class="title">The role of conformational state of pH-shifted β-conglycinin on the oil/water interfacial properties and emulsifying capacities.</span> <i>Food Hydrocolloids</i>, 108, 105990. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2020.105990" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us col"><span class="yr">2019</span><span class="me">Taha, A.</span>, Ahmed, E., Hu, T., et al. <span class="title">Effects of different ionic strengths on the physicochemical properties of plant and animal proteins-stabilized emulsions fabricated using ultrasound emulsification.</span> <i>Ultrasonics Sonochemistry</i>, 58, 104627. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2019.104627" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us"><span class="yr">2019</span>Lv, S., <span class="me">Taha, A.</span>, Hu, H., Lu, Q., Pan, S. <span class="title">Effects of ultrasonic-assisted extraction on the physicochemical properties of different walnut proteins.</span> <i>Molecules</i>, 24(23), 4260. <a class="doi" href="https://doi.org/10.3390/molecules24234260" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us"><span class="yr">2019</span>Zheng, T., Li, X., <span class="me">Taha, A.</span>, et al. <span class="title">Effect of high intensity ultrasound on the structure and physicochemical properties of soy protein isolates produced by different denaturation methods.</span> <i>Food Hydrocolloids</i>, 97, 105216. <a class="doi" href="https://doi.org/10.1016/j.foodhyd.2019.105216" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="col"><span class="yr">2019</span>Lv, W., Hu, T., <span class="me">Taha, A.</span>, et al. <span class="title">Lipo-dipeptide as an emulsifier: Performance and possible mechanism.</span> <i>Journal of Agricultural and Food Chemistry</i>, 67(22), 6377–6386. <a class="doi" href="https://doi.org/10.1021/acs.jafc.9b01721" target="_blank" rel="noopener">DOI ↗</a></li>
-      <li data-t="us col"><span class="yr">2018</span><span class="me">Taha, A.</span>, Hu, T., Zhang, Z., et al. <span class="title">Effect of different oils and ultrasound emulsification conditions on the physicochemical properties of emulsions stabilized by soy protein isolate.</span> <i>Ultrasonics Sonochemistry</i>, 49, 283–293. <a class="doi" href="https://doi.org/10.1016/j.ultsonch.2018.08.020" target="_blank" rel="noopener">DOI ↗</a></li>
+      <li data-t="pef us rev"><span class="yr">2026</span>da Silva, R.R., Celiesiute-Germaniene, R., Straksys, A., <span class="me">Taha, A.</span>, Doyen, A., de Carvalho, A.F., Casanova, F., Stirke, A. <span class="title">Structural and techno-functional modifications of pea protein fractions by non-thermal technologies.</span> <i>Food Research International</i>, 232, 118944. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodres.2026.118944" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first film"><span class="yr">2026</span><span class="me">Taha, A.</span>, Sharma, D., Harte, F.M. <span class="title">Tailoring the structure and mechanical properties of casein biodegradable films with decanoic acid.</span> <i>Food Hydrocolloids</i>, 174, 112326. <span class="badge first">First author</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.112326" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="cryo"><span class="yr">2026</span>Mourad, F.K., <span class="me">Taha, A.</span>, Sun, H., Zeng, Q., Cai, Z. <span class="title">Preservation of supramolecular structure and technofunctionality in egg yolk granules via cryogenic processing.</span> <i>International Journal of Biological Macromolecules</i>, 337(1), 149597. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.ijbiomac.2025.149597" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first pef bind"><span class="yr">2025</span><span class="me">Taha, A.</span>, Casanova, F., Khalifa, I., Talaikis, M., Kirsnytė, M., Stirkė, A. <span class="title">BSA/EGCG binding affinity modified by nanosecond pulsed electric field.</span> <i>Food Hydrocolloids</i>, 164, 111184. <span class="badge first">First author</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2025.111184" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us col"><span class="yr">2025</span>Dadi, F., <span class="me">Taha, A.</span>, Sales Queiroz, L., et al. <span class="title">Effects of ultrasound treatment on emulsifying properties of pea protein isolates obtained from four different pea flour varieties.</span> <i>Foods</i>, 14(9), 1634. <span class="pub-actions"><a class="doi" href="https://doi.org/10.3390/foods14091634" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us"><span class="yr">2025</span>Mansour, M., Khoder, R.M., Xiang, L., Zhang, L.L., <span class="me">Taha, A.</span>, et al. <span class="title">Effect of ultrasonic degradation on the physicochemical property, structure characterization, and bioactivity of <i>Houttuynia cordata</i> polysaccharide.</span> <i>Ultrasonics Sonochemistry</i>, 116, 107331. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.ultsonch.2025.107331" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="pef"><span class="yr">2024</span>Stankevič, V., Jonynaitė, K., <span class="me">Taha, A.</span>, et al. <span class="title">The advancement and utilization of Marx electric field generator for protein extraction and inducing structural alterations.</span> <i>Applied Sciences</i>, 14(9), 3886. <span class="pub-actions"><a class="doi" href="https://doi.org/10.3390/app14093886" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first pef"><span class="yr">2023</span><span class="me">Taha, A.</span>, Casanova, F., Talaikis, M., et al. <span class="title">Effects of pulsed electric field on the physicochemical and structural properties of micellar casein.</span> <i>Polymers</i>, 15(15), 3311. <span class="badge first">First author</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.3390/polym15153311" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first us rev"><span class="yr">2023</span><span class="me">Taha, A.</span>, Mehany, T., Pandiselvam, R., et al. <span class="title">Sonoprocessing: Mechanisms and recent applications of power ultrasound in food.</span> <i>Critical Reviews in Food Science and Nutrition</i>, 64(17), 6016–6054. <span class="badge first">First author</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.1080/10408398.2022.2161464" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t=""><span class="yr">2022</span>Hamad, G., Amer, A., Kirrella, G., Mehany, T., Elfayoumy, R.A., Elsabagh, R., Elghazaly, E.M., Esatbeyoglu, T., <span class="me">Taha, A.</span>, Zeitoun, A. <span class="title">Evaluation of the prevalence of <i>Staphylococcus aureus</i> in chicken fillets and its bio-control using different seaweed extracts.</span> <i>Foods</i>, 12(1), 20. <span class="pub-actions"><a class="doi" href="https://doi.org/10.3390/foods12010020" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t=""><span class="yr">2022</span>Ahmed, E., Zeitoun, A., Hamad, G., Zeitoun, M.A.M., <span class="me">Taha, A.</span>, Korma, S.A., Esatbeyoglu, T. <span class="title">Lignocellulosic biomasses from agricultural wastes improved the quality and physicochemical properties of frying oils.</span> <i>Foods</i>, 11(19), 3149. <span class="pub-actions"><a class="doi" href="https://doi.org/10.3390/foods11193149" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first pef rev"><span class="yr">2022</span><span class="me">Taha, A.</span>, Casanova, F., Šimonis, P., et al. <span class="title">Pulsed electric field: Fundamentals and effects on the structural and techno-functional properties of dairy and plant proteins.</span> <i>Foods</i>, 11(11), 1556. <span class="badge first">First author</span><span class="badge">Highly Cited</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.3390/foods11111556" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first pef col"><span class="yr">2022</span><span class="me">Taha, A.</span>, Casanova, F., Šimonis, P., et al. <span class="title">Pulsed electric field-assisted glycation of bovine serum albumin/starch conjugates improved their emulsifying properties.</span> <i>Innovative Food Science &amp; Emerging Technologies</i>, 82, 103190. <span class="badge first">First author</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.ifset.2022.103190" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="rev bind"><span class="yr">2022</span>Siddiqui, S.A., Bahmid, N.A., <span class="me">Taha, A.</span>, et al. <span class="title">Recent advances in food applications of phenolic-loaded micro/nanodelivery systems.</span> <i>Critical Reviews in Food Science and Nutrition</i>, 63(27), 8939–8959. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1080/10408398.2022.2056870" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="rev"><span class="yr">2022</span>Siddiqui, S.A., Bahmid, N.A., <span class="me">Taha, A.</span>, et al. <span class="title">Bioactive-loaded nanodelivery systems for feed and drugs of livestock; purposes, techniques and applications.</span> <i>Advances in Colloid and Interface Science</i>, 308, 102772. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.cis.2022.102772" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us col"><span class="yr">2022</span>Geng, M., Wang, Z., Qin, L., <span class="me">Taha, A.</span>, et al. <span class="title">Effect of ultrasound and coagulant types on properties of β-carotene bulk emulsion gels stabilized by soy protein.</span> <i>Food Hydrocolloids</i>, 123, 107146. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2021.107146" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us"><span class="yr">2022</span>Geng, M., Liu, J., Hu, H., Qin, L., <span class="me">Taha, A.</span>, Zhang, Z. <span class="title">A comprehensive study on structures and characterizations of 7S protein treated by high intensity ultrasound at different pH and ionic strengths.</span> <i>Food Chemistry</i>, 373, 131378. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodchem.2021.131378" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="col"><span class="yr">2021</span>Tian, Y., <span class="me">Taha, A.</span>, Zhang, P., et al. <span class="title">Effects of protein concentration, pH, and NaCl concentration on the physicochemical, interfacial, and emulsifying properties of β-conglycinin.</span> <i>Food Hydrocolloids</i>, 118, 106784. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2021.106784" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us col"><span class="yr">2021</span>Li, L., <span class="me">Taha, A.</span>, Geng, M., et al. <span class="title">Ultrasound-assisted gelation of β-carotene enriched oleogels based on candelilla wax-nut oils: Physical properties and in-vitro digestion analysis.</span> <i>Ultrasonics Sonochemistry</i>, 79, 105762. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.ultsonch.2021.105762" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us col"><span class="yr">2021</span>Geng, M., Hu, T., Zhou, Q., <span class="me">Taha, A.</span>, et al. <span class="title">Effects of different nut oils on the structures and properties of gel-like emulsions induced by ultrasound using soy protein as an emulsifier.</span> <i>International Journal of Food Science &amp; Technology</i>, 56(4), 1649–1660. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1111/ijfs.14786" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="bind"><span class="yr">2021</span>Tian, Y., Xu, G., Cao, W., Li, J., <span class="me">Taha, A.</span>, et al. <span class="title">Interaction between pH-shifted β-conglycinin and flavonoids hesperetin/hesperidin: Characterization of nanocomplexes and binding mechanism.</span> <i>LWT</i>, 140, 110698. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.lwt.2020.110698" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first us col rev"><span class="yr">2020</span><span class="me">Taha, A.</span>, Ahmed, E., Ismaiel, A., et al. <span class="title">Ultrasonic emulsification: An overview on the preparation of different emulsifiers-stabilized emulsions.</span> <i>Trends in Food Science &amp; Technology</i>, 105, 363–377. <span class="badge first">First author</span><span class="badge">Highly Cited</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.tifs.2020.09.024" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="col"><span class="yr">2020</span>Tian, Y., Zhang, Z., <span class="me">Taha, A.</span>, Chen, Y., Hu, H., Pan, S. <span class="title">Interfacial and emulsifying properties of β-conglycinin/pectin mixtures at the oil/water interface: Effect of pH.</span> <i>Food Hydrocolloids</i>, 109, 106145. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2020.106145" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="col"><span class="yr">2020</span>Tian, Y., Zhang, Z., Zhang, P., <span class="me">Taha, A.</span>, et al. <span class="title">The role of conformational state of pH-shifted β-conglycinin on the oil/water interfacial properties and emulsifying capacities.</span> <i>Food Hydrocolloids</i>, 108, 105990. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2020.105990" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first us col"><span class="yr">2019</span><span class="me">Taha, A.</span>, Ahmed, E., Hu, T., et al. <span class="title">Effects of different ionic strengths on the physicochemical properties of plant and animal proteins-stabilized emulsions fabricated using ultrasound emulsification.</span> <i>Ultrasonics Sonochemistry</i>, 58, 104627. <span class="badge first">First author</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.ultsonch.2019.104627" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us"><span class="yr">2019</span>Lv, S., <span class="me">Taha, A.</span>, Hu, H., Lu, Q., Pan, S. <span class="title">Effects of ultrasonic-assisted extraction on the physicochemical properties of different walnut proteins.</span> <i>Molecules</i>, 24(23), 4260. <span class="pub-actions"><a class="doi" href="https://doi.org/10.3390/molecules24234260" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="us"><span class="yr">2019</span>Zheng, T., Li, X., <span class="me">Taha, A.</span>, et al. <span class="title">Effect of high intensity ultrasound on the structure and physicochemical properties of soy protein isolates produced by different denaturation methods.</span> <i>Food Hydrocolloids</i>, 97, 105216. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.foodhyd.2019.105216" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="col"><span class="yr">2019</span>Lv, W., Hu, T., <span class="me">Taha, A.</span>, et al. <span class="title">Lipo-dipeptide as an emulsifier: Performance and possible mechanism.</span> <i>Journal of Agricultural and Food Chemistry</i>, 67(22), 6377–6386. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1021/acs.jafc.9b01721" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
+      <li data-t="first us col"><span class="yr">2018</span><span class="me">Taha, A.</span>, Hu, T., Zhang, Z., et al. <span class="title">Effect of different oils and ultrasound emulsification conditions on the physicochemical properties of emulsions stabilized by soy protein isolate.</span> <i>Ultrasonics Sonochemistry</i>, 49, 283–293. <span class="badge first">First author</span> <span class="pub-actions"><a class="doi" href="https://doi.org/10.1016/j.ultsonch.2018.08.020" target="_blank" rel="noopener">DOI ↗</a><button class="cite-btn" type="button">Cite</button></span></li>
     </ul>
-    <p class="empty" id="empty" hidden>No publications match that search.</p>
+    <p class="empty" id="empty" hidden>No publications match that filter or search query.</p>
 
-    <h3 class="sub">Under review</h3>
+    <h3 class="sub">Manuscripts under review <span class="count-pill">2</span></h3>
     <ul class="pubs">
       <li><span class="yr">2026</span><span class="me">Taha, A.</span>, Shunekeyeva, A., Harte, F.M. <span class="title">From opacity to clarity: Modulating the microstructure of decanoic acid–casein gels through controlled interactions.</span> Submitted to <i>Food Hydrocolloids</i>.</li>
       <li><span class="yr">2026</span><span class="me">Taha, A.</span>, Shunekeyeva, A., Harte, F.M. <span class="title">Effects of protein-to-decanoic acid molar ratios on the structural transitions, mechanical and barrier properties of casein films.</span> Submitted to <i>LWT</i>.</li>
     </ul>
 
-    <h3 class="sub">Book chapters</h3>
+    <h3 class="sub">Book chapters <span class="count-pill">2</span></h3>
     <ul class="pubs">
       <li><span class="yr">2023</span>Mehany, T., <span class="me">Taha, A.</span>, Olawoye, B., et al. <span class="title">Pigmented pseudocereals: Chemistry, functionality, and technological aspects in food systems.</span> In: <i>Pigmented Cereals and Millets: Bioactive Profile and Food Applications</i>, pp. 144–180. Royal Society of Chemistry.</li>
-      <li><span class="yr">2022</span>Hu, H., <span class="me">Taha, A.</span>, Khalifa, I. <span class="title">Effects of novel processing methods on structure, functional properties, and health benefits of soy protein.</span> In: <i>Phytochemicals in Soybeans</i>, pp. 301–318. CRC Press.</li>
+      <li><span class="yr">2022</span>Hu, H., <span class="me">Taha, A.</span>, Khalifa, I. <span class="title">Effects of novel processing methods on structure, functional properties, and health benefits of soy protein.</span> In: <i>Phytochemicals in Soybeans</i>, pp. 301–318. CRC Press. <span class="pub-actions"><a class="doi" href="https://doi.org/10.1201/9781003030294-13" target="_blank" rel="noopener">DOI ↗</a></span></li>
     </ul>
 
-    <h3 class="sub">Selected presentations</h3>
+    <h3 class="sub">Selected conference presentations <span class="count-pill">4</span></h3>
     <ul class="pubs">
       <li><span class="yr">2023</span><span class="me">Taha, A.</span>, Casanova, F., Stirke, A. <span class="title">Effects of pulsed electric field on the structural and emulsifying properties of dairy proteins.</span> 16th Baltic Conference on Food Science and Technology (FOODBALT 2023), Jelgava, Latvia.</li>
       <li><span class="yr">2022</span><span class="me">Taha, A.</span>, Casanova, F., Šimonis, P., Stirkė, A. <span class="title">Emulsifying properties of PEF-treated BSA/soluble starch conjugates.</span> 3rd Baltic Biophysics Conference, Vilnius, Lithuania. Poster.</li>
@@ -556,22 +1173,27 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
 
 <section id="teaching" class="alt">
   <div class="wrap">
-    <h2>Teaching and mentoring</h2>
-    <div class="two">
+    <div class="sec-head">
       <div>
-        <h3 style="font-size:18px;margin-bottom:8px">Teaching</h3>
+        <h2>Teaching &amp; mentoring</h2>
+        <p class="sec-sub">University instruction, laboratory supervision, pedagogical training, and open science communication.</p>
+      </div>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <h3>Teaching &amp; training</h3>
         <ul class="plain">
-          <li><b>Alexandria University, 2023–2024:</b> lecturer in Food and Dairy Sciences and Biochemistry</li>
-          <li><b>Alexandria University, 2015–2016:</b> teaching assistant, Food and Dairy Sciences laboratories</li>
-          <li><b>Online:</b> produced and presented a course on academic writing for Arabic-speaking researchers (YouTube)</li>
-          <li><b>Penn State CIRTL Associate</b> (Center for the Integration of Research, Teaching, and Learning), 2026</li>
+          <li><b>Penn State CIRTL Associate (2026):</b> Center for the Integration of Research, Teaching, and Learning (Schreyer Institute for Teaching Excellence &amp; Fox Graduate School)</li>
+          <li><b>Alexandria University (2023–2024):</b> Lecturer in Food and Dairy Sciences and Biochemistry (undergraduate lectures, course materials, assessments, and laboratories)</li>
+          <li><b>Alexandria University (2015–2016):</b> Teaching Assistant in Food and Dairy Sciences laboratories; curriculum development and assessment</li>
+          <li><b>Science communication:</b> Produced and presented an online course on academic writing for Arabic-speaking researchers on YouTube</li>
         </ul>
       </div>
-      <div>
-        <h3 style="font-size:18px;margin-bottom:8px">Mentoring</h3>
+      <div class="panel">
+        <h3>Research mentoring</h3>
         <ul class="plain">
-          <li>Undergraduate researchers in food safety and functional coatings, Penn State (2025–2026)</li>
-          <li>Undergraduate thesis group on antifungal casein–polysaccharide edible coatings for tomatoes, Alexandria University (2024–2025)</li>
+          <li><b>Penn State University (2025–2026):</b> Mentored undergraduate researchers in food safety and functional protein coatings</li>
+          <li><b>Alexandria University (2024–2025):</b> Supervised final-year undergraduate thesis group on <i>Antifungal Edible Coating with Thyme Oil, Casein and Polysaccharides: Preparation, Characterization and Impact on Tomato Quality</i></li>
         </ul>
       </div>
     </div>
@@ -580,73 +1202,134 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
 
 <section id="service">
   <div class="wrap">
-    <h2>Service and recognition</h2>
+    <div class="sec-head">
+      <h2>Service &amp; recognition</h2>
+    </div>
     <div class="two">
-      <div>
-        <h3 style="font-size:18px;margin-bottom:8px">Editorial and review</h3>
-        <ul class="plain">
-          <li>Editorial Board, <i>Journal of Food Processing and Preservation</i> (Wiley), 2025–present</li>
-          <li>Editorial Board, <i>Discover Food</i> (Springer Nature), 2024–present</li>
-          <li>Reviewer for <i>Critical Reviews in Food Science and Nutrition</i>, <i>Journal of Agricultural and Food Chemistry</i>, <i>Ultrasonics Sonochemistry</i>, <i>Innovative Food Science &amp; Emerging Technologies</i>, <i>Foods</i>, <i>Polymers</i> and others</li>
-        </ul>
+      <div class="panel">
+        <h3>Editorial boards &amp; peer review</h3>
+        <div class="editorial-cards">
+          <div class="ed-card">
+            <div><strong>Journal of Food Processing and Preservation</strong><span>Editorial Board Member · Wiley</span></div>
+            <span class="ed-yr">2025–present</span>
+          </div>
+          <div class="ed-card">
+            <div><strong>Discover Food</strong><span>Editorial Board Member · Springer Nature</span></div>
+            <span class="ed-yr">2024–present</span>
+          </div>
+        </div>
+        <p class="muted" style="font-size:14.5px;margin:0"><b>Peer reviewer for:</b> <i>Critical Reviews in Food Science and Nutrition</i>, <i>Journal of Agricultural and Food Chemistry</i>, <i>Ultrasonics Sonochemistry</i>, <i>Innovative Food Science &amp; Emerging Technologies</i>, <i>Foods</i>, <i>Polymers</i>, <i>International Journal of Food Science &amp; Technology</i>, <i>Applied Sciences</i>, and others.</p>
       </div>
-      <div>
-        <h3 style="font-size:18px;margin-bottom:8px">Awards and fellowships</h3>
-        <ul class="plain">
-          <li>Best Research Paper Award in Food Sciences, Egyptian Society of Food Industries, 2020</li>
-          <li>Research Contribution Award, Huazhong Agricultural University, 2019</li>
-          <li>Lithuanian Government PhD Scholarship, 2020–2023</li>
-          <li>China Scholarship Council MSc Scholarship, 2016–2019</li>
-          <li>Award for Outstanding Bachelor Students, Alexandria University, 2014</li>
+      <div class="panel">
+        <h3>Awards, fellowships &amp; service</h3>
+        <ul class="award-list">
+          <li><span class="ayr">2020–2023</span><span>Lithuanian Government PhD Scholarship</span></li>
+          <li><span class="ayr">2020</span><span>Best Research Paper Award in Food Sciences, Egyptian Society of Food Industries</span></li>
+          <li><span class="ayr">2019</span><span>Research Contribution Award, Huazhong Agricultural University</span></li>
+          <li><span class="ayr">2016–2019</span><span>China Scholarship Council (CSC) MSc Scholarship</span></li>
+          <li><span class="ayr">2014</span><span>Award for Outstanding Bachelor Students, Alexandria University</span></li>
         </ul>
+        <p class="muted" style="font-size:13.5px;margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)"><b>Community service:</b> English/Arabic translator, Caritas Lithuania (2020–2021) · R&amp;D Coordinator, International College Volunteer Center, HZAU (2017–2019).</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="contact" style="border-top:0">
+<section id="contact" style="border-top:0;padding-top:20px">
   <div class="wrap">
     <div class="cta">
-<svg class="wave" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H40 V22 H58 V70 H100 V22 H118 V70 H160 V22 H178 V70 H220 V22 H238 V70 H280 Q290 40 300 70 T320 70 T340 70 T360 70 T380 70 T400 70 T420 70 T440 70 T460 70 T480 70 T500 70 T520 70 T540 70 T560 70 T580 70 T600 70 T620 70 T640 70 T660 70 T680 70 T700 70"/></svg>
-    <h2>Contact</h2>
-    <p class="lead">I welcome enquiries about collaboration, student projects and joint funding proposals in food protein chemistry, non-thermal processing and sustainable materials.</p>
-    <div class="chips">
-      <a class="chip primary" href="mailto:ahmed.taha@ftmc.lt">✉ ahmed.taha@ftmc.lt</a>
-      <a class="chip" href="https://www.ftmc.lt" target="_blank" rel="noopener">FTMC</a>
-    </div>
-    <p class="muted" style="margin-top:16px">Center for Physical Sciences and Technology (FTMC), Vilnius, Lithuania · Languages: Arabic (native), English (fluent)</p>
+      <svg class="wave" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H40 V22 H58 V70 H100 V22 H118 V70 H160 V22 H178 V70 H220 V22 H238 V70 H280 Q290 40 300 70 T320 70 T340 70 T360 70 T380 70 T400 70 T420 70 T440 70 T460 70 T480 70 T500 70 T520 70 T540 70 T560 70 T580 70 T600 70 T620 70 T640 70 T660 70 T680 70 T700 70"/></svg>
+      <h2>Let’s collaborate</h2>
+      <p class="lead">I welcome enquiries about research collaborations, European and international grant consortia, student supervision, and invited talks in food protein chemistry, non-thermal processing, and biodegradable materials.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:ahmed.taha@ftmc.lt">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          ahmed.taha@ftmc.lt
+        </a>
+        <button class="btn copy-email" type="button" data-email="ahmed.taha@ftmc.lt">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span>Copy email</span>
+        </button>
+        <a class="btn" href="Ahmed_Taha_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+        <a class="btn" href="https://www.ftmc.lt" target="_blank" rel="noopener">FTMC ↗</a>
+      </div>
+      <p class="muted" style="margin:18px 0 0;font-size:14px">Center for Physical Sciences and Technology (FTMC), Saulėtekio al. 3, Vilnius, Lithuania · Languages: Arabic (native), English (fluent)</p>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Ahmed Taha</span>
+    <span>© <span id="yr">2026</span> Ahmed Taha, PhD</span>
     <span>Last updated December 2026</span>
   </div>
 </footer>
 
+<!-- Lightbox modal for prototype gallery -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Prototype image preview" hidden>
+  <div class="lb-inner">
+    <img id="lb-img" src="" alt="">
+    <div class="lb-caption" id="lb-cap"></div>
+    <div class="lb-controls">
+      <button class="lb-btn" id="lb-prev" type="button">← Previous</button>
+      <button class="lb-btn" id="lb-close" type="button">Close (Esc)</button>
+      <button class="lb-btn" id="lb-next" type="button">Next →</button>
+    </div>
+  </div>
+</div>
+
 <script>
-// Theme toggle (remembers choice in this browser if storage is available)
+// Theme toggle + icon sync
 (function(){
-  var root=document.documentElement, btn=document.getElementById('theme');
+  var root=document.documentElement, btn=document.getElementById('theme'), ico=document.getElementById('theme-ico');
+  var sun='<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>';
+  var moon='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>';
+  function currentTheme(){
+    return root.getAttribute('data-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  }
+  function paint(){
+    var dark = currentTheme() === 'dark';
+    ico.innerHTML = dark ? sun : moon;
+    btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    btn.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  }
   try{var s=localStorage.getItem('theme'); if(s) root.setAttribute('data-theme',s);}catch(e){}
+  paint();
   btn.addEventListener('click',function(){
-    var cur=root.getAttribute('data-theme') ||
-      (window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
-    var next=cur==='dark'?'light':'dark';
-    root.setAttribute('data-theme',next);
-    try{localStorage.setItem('theme',next);}catch(e){}
+    var next = currentTheme() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try{localStorage.setItem('theme', next);}catch(e){}
+    paint();
   });
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
 
-// Publication filters and search
+// Copy email buttons
+(function(){
+  [].forEach.call(document.querySelectorAll('.copy-email'), function(b){
+    b.addEventListener('click', function(){
+      var email = b.dataset.email, span = b.querySelector('span');
+      if(!navigator.clipboard){window.location.href='mailto:'+email; return;}
+      navigator.clipboard.writeText(email).then(function(){
+        var orig = span.textContent;
+        span.textContent = 'Copied!';
+        setTimeout(function(){span.textContent = orig;}, 1800);
+      });
+    });
+  });
+})();
+
+// Publication filters, search, live counter, and copy citation
 (function(){
   var items=[].slice.call(document.querySelectorAll('#publist li'));
   var btns=[].slice.call(document.querySelectorAll('.filter'));
-  var q=document.getElementById('q'), empty=document.getElementById('empty');
+  var q=document.getElementById('q'), qClear=document.getElementById('q-clear');
+  var empty=document.getElementById('empty'), status=document.getElementById('pub-status');
+  var totalPill=document.getElementById('total-pill');
+  if(totalPill) totalPill.textContent=items.length;
   var active='all';
+
   btns.forEach(function(b){
     var f=b.dataset.f;
     var n=f==='all'?items.length:items.filter(function(li){return (' '+li.dataset.t+' ').indexOf(' '+f+' ')>-1;}).length;
@@ -657,30 +1340,114 @@ nav .links a[aria-current="true"]::after{content:"";position:absolute;left:0;rig
       apply();
     });
   });
-  q.addEventListener('input',apply);
+
+  q.addEventListener('input',function(){
+    qClear.hidden = !q.value;
+    apply();
+  });
+  qClear.addEventListener('click',function(){
+    q.value=''; qClear.hidden=true; q.focus(); apply();
+  });
+
   function apply(){
     var term=q.value.trim().toLowerCase(), shown=0;
     items.forEach(function(li){
       var okF=active==='all'||(' '+li.dataset.t+' ').indexOf(' '+active+' ')>-1;
       var okQ=!term||li.textContent.toLowerCase().indexOf(term)>-1;
-      li.hidden=!(okF&&okQ); if(okF&&okQ) shown++;
+      li.hidden=!(okF&&okQ);
+      if(okF&&okQ) shown++;
     });
     empty.hidden=shown>0;
+    status.textContent='Showing '+shown+' of '+items.length+' journal articles';
   }
+  apply();
+
+  // One-click citation copy
+  items.forEach(function(li){
+    var btn=li.querySelector('.cite-btn');
+    if(!btn) return;
+    btn.addEventListener('click',function(){
+      var clone=li.cloneNode(true);
+      var yr=clone.querySelector('.yr');
+      var yearText=yr?yr.textContent.trim():'';
+      if(yr) yr.remove();
+      [].forEach.call(clone.querySelectorAll('.badge,.pub-actions'),function(el){el.remove();});
+      var doiLink=li.querySelector('.doi');
+      var doi=doiLink?(' '+doiLink.getAttribute('href')):'';
+      var text=clone.textContent.replace(/\s+/g,' ').trim()+' ('+yearText+').'+doi;
+      if(navigator.clipboard){
+        navigator.clipboard.writeText(text).then(function(){
+          btn.textContent='Copied'; btn.classList.add('copied');
+          setTimeout(function(){btn.textContent='Cite'; btn.classList.remove('copied');},1600);
+        });
+      }
+    });
+  });
 })();
 
-// Scroll reveal and active nav link
+// Prototype gallery lightbox
 (function(){
-  var els=document.querySelectorAll('.card,.selected li,.timeline>li,.stats,.callout,.showcase');
-  if(!('IntersectionObserver' in window)){return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
-  els.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%4)*60)+'ms';io.observe(el);});
-  var links={};[].forEach.call(document.querySelectorAll('nav .links a'),function(a){links[a.getAttribute('href').slice(1)]=a;});
-  var so=new IntersectionObserver(function(es){es.forEach(function(e){
-    var a=links[e.target.id]; if(!a) return;
-    if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});a.setAttribute('aria-current','true');}
-  });},{rootMargin:'-45% 0px -50% 0px'});
-  [].forEach.call(document.querySelectorAll('section[id]'),function(sec){so.observe(sec);});
+  var triggers=[].slice.call(document.querySelectorAll('.shot-btn'));
+  var lb=document.getElementById('lightbox'), img=document.getElementById('lb-img'), cap=document.getElementById('lb-cap');
+  var idx=0;
+  function show(i){
+    idx=(i+triggers.length)%triggers.length;
+    var t=triggers[idx];
+    img.src=t.dataset.src;
+    img.alt=t.querySelector('img').alt;
+    cap.textContent=t.dataset.cap;
+    lb.hidden=false;
+    document.body.style.overflow='hidden';
+  }
+  function close(){
+    lb.hidden=true;
+    document.body.style.overflow='';
+  }
+  triggers.forEach(function(t,i){t.addEventListener('click',function(){show(i);});});
+  document.getElementById('lb-close').addEventListener('click',close);
+  document.getElementById('lb-prev').addEventListener('click',function(){show(idx-1);});
+  document.getElementById('lb-next').addEventListener('click',function(){show(idx+1);});
+  lb.addEventListener('click',function(e){if(e.target===lb) close();});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden) return;
+    if(e.key==='Escape') close();
+    else if(e.key==='ArrowLeft') show(idx-1);
+    else if(e.key==='ArrowRight') show(idx+1);
+  });
+})();
+
+// Scroll reveal, active nav link, and reading progress bar
+(function(){
+  var prog=document.getElementById('progress');
+  function updateProgress(){
+    var max=document.documentElement.scrollHeight-innerHeight;
+    prog.style.width=(max>0?Math.min(100,(scrollY/max)*100):0)+'%';
+  }
+  addEventListener('scroll',updateProgress,{passive:true});
+  updateProgress();
+
+  var els=document.querySelectorAll('.card,.selected li,.timeline>li,.stats,.grant,.callout,.showcase,.panel,.method-group,.profile-box,.impact-banner');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%4)*50)+'ms';io.observe(el);});
+  }
+
+  var links={};
+  [].forEach.call(document.querySelectorAll('nav .links a'),function(a){links[a.getAttribute('href').slice(1)]=a;});
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        var a=links[e.target.id]; if(!a) return;
+        if(e.isIntersecting){
+          Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});
+          a.setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-42% 0px -52% 0px'});
+    [].forEach.call(document.querySelectorAll('section[id]'),function(sec){so.observe(sec);});
+  }
   addEventListener('scroll',function(){
     if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){
       Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});
